@@ -1,107 +1,5 @@
 {
   "seen": {
-    "5c410c987a30f032223025fd89cc7ba0": {
-      "title": "Chief Commercial Officer (CCO) (m/w/d)",
-      "company": "FICUS HEALTH",
-      "first_seen": "2026-10-29T12:41:30.877050",
-      "score": 40.0
-    },
-    "842e7dbc6bad7527316a4f6e669f3cf4": {
-      "title": "Senior Vice President Corporate Strategy, Growth & Transformation (m/f/d)",
-      "company": "EOS Group",
-      "first_seen": "2026-10-29T12:41:30.877059",
-      "score": 45.0
-    },
-    "e65b55bb3ad59105c4952e0a6dba4795": {
-      "title": "Director, Translational Data Enablement (m/f/d)",
-      "company": "AstraZeneca",
-      "first_seen": "2026-10-29T12:41:30.877061",
-      "score": 50.0
-    },
-    "ab08c896cb5201ce54e2fbbadae4d6ab": {
-      "title": "Director, Client Partnerships and Strategy",
-      "company": "M3 USA",
-      "first_seen": "2026-10-29T12:41:30.877063",
-      "score": 45.0
-    },
-    "106a906fd280262556eb760eb410400a": {
-      "title": "Business Development Director (m/w/d).",
-      "company": "UPS",
-      "first_seen": "2026-10-29T12:41:30.877071",
-      "score": 40.0
-    },
-    "9ed666f3c1d8192ad27ac25cbb00d1d0": {
-      "title": "Commercial Director - EU/Africa",
-      "company": "Blue Standard Inc. | Innovations for Healthier, Safer, & Sustainable CPG",
-      "first_seen": "2026-10-29T12:41:30.877073",
-      "score": 45.0
-    },
-    "d62ecdde0c613dc45d9fb338f2bc49ad": {
-      "title": "Chief Operating Officer (COO) \u2013 AI & PropTech Startup (m/w/d)",
-      "company": "ResidAI",
-      "first_seen": "2026-10-29T12:41:30.877074",
-      "score": 40.0
-    },
-    "e9a530c35f5528319e6a28f843dd01e4": {
-      "title": "Head of Manufacturing \u2013 Production Scale-Up | SpaceTech",
-      "company": "Demexios",
-      "first_seen": "2026-10-29T12:41:30.877076",
-      "score": 40.0
-    },
-    "25397610f804bfa518c4c3d064f14e79": {
-      "title": "Head of Manufacturing \u2013 Production Scale-Up | SpaceTech",
-      "company": "Demexios",
-      "first_seen": "2026-10-29T12:41:30.877077",
-      "score": 40.0
-    },
-    "65af3bca830bd61e7421c3b0002c8ed3": {
-      "title": "Site Director",
-      "company": "SPI Pharma",
-      "first_seen": "2026-10-29T12:41:30.877078",
-      "score": 40.0
-    },
-    "c678e8d711e8705d78a765ccbdc35921": {
-      "title": "Director, Supplier Relationship Manager 1",
-      "company": "Teva Pharmaceuticals",
-      "first_seen": "2026-10-29T12:41:30.877080",
-      "score": 45.0
-    },
-    "5c2b531dd5a0c57f070de6e40d14193f": {
-      "title": "Join Our Talent Community for Medical & Commercial Leadership Opportunities - DACH",
-      "company": "AbbVie",
-      "first_seen": "2026-10-29T12:41:30.877081",
-      "score": 40.0
-    },
-    "6dcc29174b753d89bea79a31856bfbb2": {
-      "title": "Business Development Lead \u2013 Strategic Partnerships Healthcare (m/w/d)",
-      "company": "Rebel Recruiting",
-      "first_seen": "2026-10-29T12:41:30.877084",
-      "score": 50.0
-    },
-    "9f85d1617870fde9e46550e8ef149d34": {
-      "title": "Join Our Talent Community for Medical & Commercial Leadership Opportunities - DACH",
-      "company": "AbbVie",
-      "first_seen": "2026-10-29T12:41:30.877090",
-      "score": 40.0
-    },
-    "f17232d15e9aafbf77454ee826cec2e4": {
-      "title": "Careers",
-      "company": "Vara (formerly Merantix Healthcare)",
-      "first_seen": "2026-10-29T12:41:30.877093",
-      "score": 40.0
-    },
-    "9215c9dada0457eb9371fefc8e3bc8a0": {
-      "title": "See open positions",
-      "company": "Vara (formerly Merantix Healthcare)",
-      "first_seen": "2026-10-29T12:41:30.877096",
-      "score": 40.0
-    },
-    "c07eb58bd412ba7595691e473cc02e16": {
-      "title": "Career growth in oncology and immunology: Lessons from two J&J leaders",
-      "company": "Johnson & Johnson Innovation",
-      "first_seen": "2026-10-29T12:41:30.877099",
-      "score": 40.0
-    },
     "2e54b30850584c3c1ba370c73cbdff1c": {
       "title": "General Manager - DACH",
       "company": "Hologic, Inc.",
@@ -2219,11 +2117,59 @@
       "company": "Fresenius Digital Health",
       "first_seen": "2026-11-27T16:26:52.702014",
       "score": 45.0
+    },
+    "33ecc6aa907a4e082c82afd04845e966": {
+      "title": "Chief of Staff - Strategie / Transformation / Pharma (m/w/d)",
+      "company": "Workwise",
+      "first_seen": "2026-11-28T15:20:41.756615",
+      "score": 60.0
+    },
+    "1fef86c07d1abe62b7357a743dd439ff": {
+      "title": "Head of Sales (m/w/x) | Digital Health",
+      "company": "Cara Care",
+      "first_seen": "2026-11-28T15:20:41.756627",
+      "score": 40.0
+    },
+    "bf02bb13572e5b016f1673c99ca127fd": {
+      "title": "Head of Sales (m/w/x) | Digital Health",
+      "company": "Cara Care",
+      "first_seen": "2026-11-28T15:20:41.756630",
+      "score": 40.0
+    },
+    "73ddf29950ade4b514d3c01e4c57f56b": {
+      "title": "Senior Sales Director (Pharma Biotech Industry)",
+      "company": "Thermo Fisher Scientific",
+      "first_seen": "2026-11-28T15:20:41.756632",
+      "score": 45.0
+    },
+    "863dccada10d515502aa1520604033eb": {
+      "title": "Country Manager Neurology (f/m/d) - Germany",
+      "company": "Regeneron",
+      "first_seen": "2026-11-28T15:20:41.756634",
+      "score": 55.0
+    },
+    "0d394ef4614ed6cbd0a39d39c7b63a4a": {
+      "title": "Head of Commercial Excellence & Country Performance (m/w/d)",
+      "company": "Viessmann Climate Solutions",
+      "first_seen": "2026-11-28T15:20:41.756636",
+      "score": 60.0
+    },
+    "f17232d15e9aafbf77454ee826cec2e4": {
+      "title": "Careers",
+      "company": "Vara (formerly Merantix Healthcare)",
+      "first_seen": "2026-11-28T15:20:41.756637",
+      "score": 40.0
+    },
+    "9215c9dada0457eb9371fefc8e3bc8a0": {
+      "title": "See open positions",
+      "company": "Vara (formerly Merantix Healthcare)",
+      "first_seen": "2026-11-28T15:20:41.756639",
+      "score": 40.0
     }
   },
-  "last_run": "2026-11-27T16:26:52.702019",
+  "last_run": "2026-11-28T15:20:41.756649",
   "stats": {
-    "total_seen": 370,
-    "total_reported": 2178
+    "total_seen": 361,
+    "total_reported": 2186
   }
 }
