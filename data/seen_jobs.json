@@ -1,89 +1,5 @@
 {
   "seen": {
-    "2e54b30850584c3c1ba370c73cbdff1c": {
-      "title": "General Manager - DACH",
-      "company": "Hologic, Inc.",
-      "first_seen": "2026-10-30T12:32:30.891367",
-      "score": 55.0
-    },
-    "0722436252650f3fb27b5f7be0c30e09": {
-      "title": "Associate Director Business Enablement (m/f/d)",
-      "company": "Redcare Pharmacy",
-      "first_seen": "2026-10-30T12:32:30.891378",
-      "score": 60.0
-    },
-    "b0d017f051180de4bc32f8a066e54195": {
-      "title": "EY-Parthenon Senior Manager Projektleitung Digitalprojekte - Strategy and Transactions (w/m/d)",
-      "company": "EY-Parthenon",
-      "first_seen": "2026-10-30T12:32:30.891381",
-      "score": 40.0
-    },
-    "3f6b9741ff761d4935fa62595bc535d6": {
-      "title": "EY-Parthenon Senior Manager Projektleitung Digitalprojekte - Strategy and Transactions (w/m/d)",
-      "company": "EY-Parthenon",
-      "first_seen": "2026-10-30T12:32:30.891383",
-      "score": 40.0
-    },
-    "9c0e0bb28b84a4047d7030abb35d7bdb": {
-      "title": "German Speaking Head of Sales (MedTech) - Hybrid",
-      "company": "juucy",
-      "first_seen": "2026-10-30T12:32:30.891385",
-      "score": 40.0
-    },
-    "d41ea1761ad91357e9c797584828eb9f": {
-      "title": "Director, Sales DACH",
-      "company": "Corcept Therapeutics",
-      "first_seen": "2026-10-30T12:32:30.891387",
-      "score": 40.0
-    },
-    "fab5179eab77d1553fd6dc8c90fcf8e5": {
-      "title": "Head of Operations - Administration (all genders)",
-      "company": "Lingoda GmbH",
-      "first_seen": "2026-10-30T12:32:30.891389",
-      "score": 55.0
-    },
-    "e640a3d9f1343db8bbc03f030012da66": {
-      "title": "Head of Transportation (m/f/d)",
-      "company": "PHOENIX Pharmahandel GmbH & Co KG",
-      "first_seen": "2026-10-30T12:32:30.891391",
-      "score": 40.0
-    },
-    "d7c08520e22b51a3a0a3e21981d3dbff": {
-      "title": "Interim Associate Director IT Governance (m/f/d)",
-      "company": "Redcare Pharmacy",
-      "first_seen": "2026-10-30T12:32:30.891392",
-      "score": 60.0
-    },
-    "695e371bb058431ae22bb572e2e817d2": {
-      "title": "Associate Director AI Security",
-      "company": "BioNTech SE",
-      "first_seen": "2026-10-30T12:32:30.891394",
-      "score": 55.0
-    },
-    "569f29e6f5c328b45d6c9ef6536b3941": {
-      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
-      "company": "OPTIMA pharma",
-      "first_seen": "2026-10-30T12:32:30.891396",
-      "score": 40.0
-    },
-    "36704dffd2446c0669c7b48ad6a1d363": {
-      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
-      "company": "OPTIMA pharma",
-      "first_seen": "2026-10-30T12:32:30.891397",
-      "score": 40.0
-    },
-    "76d8a615f99b5cafdac0805f4e7ef2a7": {
-      "title": "Director Sales Growth (w/m/d)",
-      "company": "T\u00dcV S\u00dcD",
-      "first_seen": "2026-10-30T12:32:30.891399",
-      "score": 40.0
-    },
-    "73ed20055ad766af20e55e5b8a36b08f": {
-      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
-      "company": "OPTIMA pharma",
-      "first_seen": "2026-10-30T12:32:30.891401",
-      "score": 40.0
-    },
     "82d3e037aa3c71f456bb7adf376e5cd4": {
       "title": "VP, Interventional Commercial Leader",
       "company": "GE HealthCare",
@@ -2165,11 +2081,71 @@
       "company": "Vara (formerly Merantix Healthcare)",
       "first_seen": "2026-11-28T15:20:41.756639",
       "score": 40.0
+    },
+    "84eb1db82eb4ee6bd920553a85a57144": {
+      "title": "Projektleiter Healthcare - Business Consulting (w/m/d)",
+      "company": "EY",
+      "first_seen": "2026-11-29T15:21:50.751728",
+      "score": 40.0
+    },
+    "d5fa06e258f3b37681f932fdc5109274": {
+      "title": "Digital Biomarker Science & Technology Neuroscience Lead",
+      "company": "Roche",
+      "first_seen": "2026-11-29T15:21:50.751739",
+      "score": 50.0
+    },
+    "2cdd15bd48471c28f1cda9d30bdc8677": {
+      "title": "Head of IT & Digital Transformation (m/f/d) \u2013 IT strategy, ERP & AI",
+      "company": "PRCSS GmbH (as recruitment consultancy)",
+      "first_seen": "2026-11-29T15:21:50.751742",
+      "score": 45.0
+    },
+    "0e13aaf032a7bc24c9444a074bb90410": {
+      "title": "German Speaking Head of Digital Growth & E-Commerce (Hybrid)",
+      "company": "Ignite",
+      "first_seen": "2026-11-29T15:21:50.751744",
+      "score": 40.0
+    },
+    "cb45b04d63b125ef0b242b5e3605fe32": {
+      "title": "Regional Access Manager - Insights and Strategy Management (all genders) (Vollzeit, unbefristet)",
+      "company": "AbbVie",
+      "first_seen": "2026-11-29T15:21:50.751745",
+      "score": 40.0
+    },
+    "ee8497a296b7e07e1f2e6b0222a6aa94": {
+      "title": "Senior Director, Market Access",
+      "company": "Alexion Pharmaceuticals, Inc.",
+      "first_seen": "2026-11-29T15:21:50.751747",
+      "score": 50.0
+    },
+    "452dcc84a8ca24817c05d1b7f0d8837e": {
+      "title": "Associate Director, Commercial Operations, Germany",
+      "company": "Acadia Pharmaceuticals",
+      "first_seen": "2026-11-29T15:21:50.751748",
+      "score": 70.0
+    },
+    "956b6d548883ef9731c5c3fd4be425c1": {
+      "title": "Head of Commercial Excellence & Country Performance (m/w/d)",
+      "company": "Carrier",
+      "first_seen": "2026-11-29T15:21:50.751750",
+      "score": 60.0
+    },
+    "93e9a2b4261dd382dfc0a788f6b4bbe3": {
+      "title": "Lead Solution Architect & Go-to-Market Manager (w/m/x) - Application Management Services",
+      "company": "NTT DATA Europe & Latam",
+      "first_seen": "2026-11-29T15:21:50.751751",
+      "score": 40.0
+    },
+    "21cde9869373440a426c2eb8d171665a": {
+      "title": "Lead Solution Architect & Go-to-Market Manager (w/m/x) - Application Management Services",
+      "company": "NTT DATA Europe & Latam",
+      "first_seen": "2026-11-29T15:21:50.751752",
+      "score": 40.0
     }
   },
-  "last_run": "2026-11-28T15:20:41.756649",
+  "last_run": "2026-11-29T15:21:50.751757",
   "stats": {
-    "total_seen": 361,
-    "total_reported": 2186
+    "total_seen": 357,
+    "total_reported": 2196
   }
 }
