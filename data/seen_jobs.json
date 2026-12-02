@@ -1,77 +1,5 @@
 {
   "seen": {
-    "ad223cdd1646cbad6949aeb6b25615f5": {
-      "title": "Chief Revenue Officer (CRO) (m/w/d)",
-      "company": "Vivira Health Lab",
-      "first_seen": "2026-11-01T12:59:43.327819",
-      "score": 40.0
-    },
-    "63e8d506104fde05f6072cca2887070b": {
-      "title": "Chief Revenue Officer (CRO) (m/w/d)",
-      "company": "Vivira Health Lab",
-      "first_seen": "2026-11-01T12:59:43.327828",
-      "score": 40.0
-    },
-    "662d68efaaf87cb0ba77e1a046693b3a": {
-      "title": "EY-Parthenon Senior Manager Projektleitung Digitalprojekte - Strategy and Transactions (w/m/d)",
-      "company": "EY-Parthenon",
-      "first_seen": "2026-11-01T12:59:43.327830",
-      "score": 40.0
-    },
-    "bb63f1ae10fbde99c1729a78614ca361": {
-      "title": "Product Strategy Lead (x/f/m)",
-      "company": "Doctolib",
-      "first_seen": "2026-11-01T12:59:43.327832",
-      "score": 55.0
-    },
-    "81ac06365ef68e232b1c0d31a8c5a008": {
-      "title": "Product Marketing Lead (x/f/m)",
-      "company": "Doctolib",
-      "first_seen": "2026-11-01T12:59:43.327834",
-      "score": 50.0
-    },
-    "0fc0b015e2aabc160b3f7b2f51701ca8": {
-      "title": "Director, Clinical Study Management",
-      "company": "Alimentiv",
-      "first_seen": "2026-11-01T12:59:43.327835",
-      "score": 40.0
-    },
-    "b0c4637fb42d956290b902f60629f074": {
-      "title": "Director, Clinical Study Management",
-      "company": "Alimentiv",
-      "first_seen": "2026-11-01T12:59:43.327837",
-      "score": 40.0
-    },
-    "987847dd434c1772d4830a81b74cf27a": {
-      "title": "Associate Director, Market Access and Pricing \u2013 Germany",
-      "company": "Genmab",
-      "first_seen": "2026-11-01T12:59:43.327839",
-      "score": 60.0
-    },
-    "c83f9bb28e811beed522bda4e20c7c42": {
-      "title": "Lead Cloud Software Architect - Pharma Solutions (w/m/x)",
-      "company": "NTT DATA Europe & Latam",
-      "first_seen": "2026-11-01T12:59:43.327846",
-      "score": 40.0
-    },
-    "e22006a2c02ea0a2e88d8cf476bcbb13": {
-      "title": "Lead Cloud Software Architect - Pharma Solutions (w/m/x)",
-      "company": "NTT DATA Europe & Latam",
-      "first_seen": "2026-11-01T12:59:43.327849",
-      "score": 40.0
-    },
-    "aafaeaaf3761dc452ef0ba5233107d41": {
-      "title": "COMMERCIAL HEAD OF CYBER (M/W/D)",
-      "company": "Bureau Veritas | Marine & Offshore",
-      "first_seen": "2026-11-01T12:59:43.327852",
-      "score": 40.0
-    },
-    "6e5d7af807da835b263e9b3b7b113cb1": {
-      "title": "Lead Consultant (all genders) Digital Transformation",
-      "company": "valantic",
-      "first_seen": "2026-11-01T12:59:43.327855",
-      "score": 40.0
-    },
     "707cdabb8500d191912e814657264886": {
       "title": "Chief Revenue Officer (CRO) (m/w/d)",
       "company": "Vivira Health Lab",
@@ -2081,11 +2009,113 @@
       "company": "Merck Group",
       "first_seen": "2026-11-30T18:50:41.339785",
       "score": 40.0
+    },
+    "9a59943d4e3530c903f0081531196d69": {
+      "title": "Strategy & Operations Director (m/w/d)",
+      "company": "Johnson & Johnson",
+      "first_seen": "2026-12-02T01:49:35.009126",
+      "score": 55.0
+    },
+    "133a9c9de57a80e2c8da45c471716c6f": {
+      "title": "Head of Biopharma Germany & Switzerland (m/f/d)",
+      "company": "Fresenius Kabi",
+      "first_seen": "2026-12-02T01:49:35.009140",
+      "score": 40.0
+    },
+    "9805760d9e2bf91dddf0244d51d4e0bd": {
+      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
+      "company": "OPTIMA pharma",
+      "first_seen": "2026-12-02T01:49:35.009143",
+      "score": 40.0
+    },
+    "a661d437812861cb38bb4646d5059025": {
+      "title": "Head of Operations/Country Lead: Germany",
+      "company": "Pod Talent",
+      "first_seen": "2026-12-02T01:49:35.009145",
+      "score": 55.0
+    },
+    "1a0da7a5c2097d06e51d0a15a4cc836f": {
+      "title": "Associate Director Brand Marketing & Media (m/f/d)",
+      "company": "Redcare Pharmacy",
+      "first_seen": "2026-12-02T01:49:35.009146",
+      "score": 60.0
+    },
+    "68f163139cdfa3eab8a93235e2bcfacf": {
+      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
+      "company": "OPTIMA pharma",
+      "first_seen": "2026-12-02T01:49:35.009148",
+      "score": 40.0
+    },
+    "8be985e3e2da226e2282feefe219b2d6": {
+      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
+      "company": "OPTIMA pharma",
+      "first_seen": "2026-12-02T01:49:35.009149",
+      "score": 40.0
+    },
+    "50e65116a309423bde156a456581702a": {
+      "title": "Client Outcomes Director (Healthcare & Life Sciences)",
+      "company": "SoftServe",
+      "first_seen": "2026-12-02T01:49:35.009161",
+      "score": 45.0
+    },
+    "a4a1a947beb63bca6ac3789862a2b076": {
+      "title": "Commercial Leader \u2013 Acute Care Germany (Monitoring Systems & Anesthesia) (m/w/d)",
+      "company": "GE HealthCare",
+      "first_seen": "2026-12-02T01:49:35.009162",
+      "score": 45.0
+    },
+    "563322d10512d8f3cd0969702990a449": {
+      "title": "Dental Professional Lead",
+      "company": "Philips",
+      "first_seen": "2026-12-02T01:49:35.009164",
+      "score": 50.0
+    },
+    "038456d78f7231e0209657a902e5a99b": {
+      "title": "Senior Director, Commercial, EU Center",
+      "company": "BridgeBio",
+      "first_seen": "2026-12-02T01:49:35.009165",
+      "score": 40.0
+    },
+    "f3abb1f70d218ed14fe3127e1e1e4551": {
+      "title": "Head of Business Development (all genders) \u2013 Medizintechnik / Life Sciences, High Tech & Electronics oder Consumer Products",
+      "company": "MHP \u2013 A Porsche Company",
+      "first_seen": "2026-12-02T01:49:35.009167",
+      "score": 65.0
+    },
+    "bde7ed1f41299f6ff19f998efcfd7847": {
+      "title": "Head of Business Development (all genders) \u2013 Medizintechnik / Life Sciences, High Tech & Electronics oder Consumer Products",
+      "company": "MHP \u2013 A Porsche Company",
+      "first_seen": "2026-12-02T01:49:35.009168",
+      "score": 65.0
+    },
+    "65121cfc1bbd27f92a9ef21c37889a46": {
+      "title": "Country Manager - Germany",
+      "company": "Glenmark Europe",
+      "first_seen": "2026-12-02T01:49:35.009170",
+      "score": 55.0
+    },
+    "33a82c859223316a5970c559231d46fe": {
+      "title": "Director Business Development - Biopharma (m/f/d)",
+      "company": "Fresenius Kabi",
+      "first_seen": "2026-12-02T01:49:35.009171",
+      "score": 45.0
+    },
+    "93f20fc7244e1af3ca5e1f5f0b60ad38": {
+      "title": "Head of Business Development (all genders) \u2013 Medizintechnik / Life Sciences, High Tech & Electronics oder Consumer Products",
+      "company": "MHP \u2013 A Porsche Company",
+      "first_seen": "2026-12-02T01:49:35.009173",
+      "score": 65.0
+    },
+    "02fa0b7f881beceba07aca07e6ae150f": {
+      "title": "BerlinSenior Manager Corporate Development (m/w/d)",
+      "company": "Fresenius Digital Health",
+      "first_seen": "2026-12-02T01:49:35.009174",
+      "score": 40.0
     }
   },
-  "last_run": "2026-11-30T18:50:41.339789",
+  "last_run": "2026-12-02T01:49:35.009180",
   "stats": {
-    "total_seen": 347,
-    "total_reported": 2202
+    "total_seen": 352,
+    "total_reported": 2219
   }
 }
