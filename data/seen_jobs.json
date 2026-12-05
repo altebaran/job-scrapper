@@ -1,83 +1,5 @@
 {
   "seen": {
-    "76c7d24ed3dcea27b3d2ec8bde8e2304": {
-      "title": "Senior Director, Commercial Clinical Next-Generation Sequencing, EMEA",
-      "company": "Thermo Fisher Scientific",
-      "first_seen": "2026-11-05T14:27:06.689576",
-      "score": 45.0
-    },
-    "dc5a8d8628f0a911451cead4dfbbdf93": {
-      "title": "Director, Business Development (Europe, Comms)",
-      "company": "Syneos Health Commercial Solutions",
-      "first_seen": "2026-11-05T14:27:06.689590",
-      "score": 45.0
-    },
-    "6f6eb0c2d1f1bbb882d4884fbac4134c": {
-      "title": "Head of Customer and Commercial Excellence, Advanced Therapies (f/m/d)",
-      "company": "Siemens Healthineers",
-      "first_seen": "2026-11-05T14:27:06.689595",
-      "score": 55.0
-    },
-    "e8d4c2a524a306e44312dd85b23ccf6d": {
-      "title": "General Manager, Germany (m/f/d)",
-      "company": "LEO Pharma",
-      "first_seen": "2026-11-05T14:27:06.689598",
-      "score": 60.0
-    },
-    "bf7cc7ec9edc431166b42bec050e5572": {
-      "title": "Associate Director ERP Integration & Solution Architecture - Finance",
-      "company": "BioNTech SE",
-      "first_seen": "2026-11-05T14:27:06.689601",
-      "score": 55.0
-    },
-    "a7ca1e2ee563904fdffee6e9e3b51e9f": {
-      "title": "Associate Director ERP Integration & Solution Architecture - SCM",
-      "company": "BioNTech SE",
-      "first_seen": "2026-11-05T14:27:06.689603",
-      "score": 55.0
-    },
-    "b619aba11dd9ae851b4001c77b47be1e": {
-      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
-      "company": "OPTIMA pharma",
-      "first_seen": "2026-11-05T14:27:06.689604",
-      "score": 40.0
-    },
-    "62588faa9a66ff01bbd30a4fa91c8550": {
-      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
-      "company": "OPTIMA pharma",
-      "first_seen": "2026-11-05T14:27:06.689606",
-      "score": 40.0
-    },
-    "94cf7b38fd140689f49c73dc1278ec36": {
-      "title": "Head of Sales & Business Development (m/w/d) in Vollzeit",
-      "company": "Staeudle GmbH",
-      "first_seen": "2026-11-05T14:27:06.689608",
-      "score": 40.0
-    },
-    "2c695379cd75811f871972fcb974d2a1": {
-      "title": "Leiter DMS / ECM | Vertrieb, Business Development, Delivery | bis 150.000 \u20ac + PKW (mwd)",
-      "company": "Vesterling AG",
-      "first_seen": "2026-11-05T14:27:06.689609",
-      "score": 40.0
-    },
-    "e8e53b2d30402c67fbf3b8405cc6e824": {
-      "title": "Medical Director (m/f/d)",
-      "company": "Accord Healthcare",
-      "first_seen": "2026-11-05T14:27:06.689611",
-      "score": 40.0
-    },
-    "563d77cd9c1824f71d03c789f87d2d59": {
-      "title": "Regionalleitung Healthcare Region Nord",
-      "company": "Almirall",
-      "first_seen": "2026-11-05T14:27:06.689613",
-      "score": 40.0
-    },
-    "8281b952e0ddfafdeae407cf84b72fd1": {
-      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
-      "company": "OPTIMA pharma",
-      "first_seen": "2026-11-05T14:27:06.689615",
-      "score": 40.0
-    },
     "7aeaa8b603112bc9d6887ce551b9f9a9": {
       "title": "Director, R&D \u2013 Surgical Intelligence",
       "company": "Stryker",
@@ -1955,11 +1877,65 @@
       "company": "Prematch",
       "first_seen": "2026-12-04T14:36:12.891610",
       "score": 40.0
+    },
+    "4d132b60c32389d7723f00b84ffabd55": {
+      "title": "Head of Product Management, Lower Body (m/f/d)",
+      "company": "Enovis",
+      "first_seen": "2026-12-05T15:27:43.995188",
+      "score": 60.0
+    },
+    "476970008923715e92bd3adc6bcee705": {
+      "title": "Director, Data & AI, Commercial (m/f/d)",
+      "company": "Redcare Pharmacy",
+      "first_seen": "2026-12-05T15:27:43.995199",
+      "score": 45.0
+    },
+    "6fe0986535dbf48c859cdf753b62d81d": {
+      "title": "Country Cluster Lead - Endocrinology and Metabolic Health - Eastern Europe",
+      "company": "Syneos Health Commercial Solutions",
+      "first_seen": "2026-12-05T15:27:43.995202",
+      "score": 40.0
+    },
+    "ef1a9c96de10e17347913e049471aa6f": {
+      "title": "Director, Data & AI, Commercial (m/f/d)",
+      "company": "Redcare Pharmacy",
+      "first_seen": "2026-12-05T15:27:43.995203",
+      "score": 45.0
+    },
+    "05b2c7df999c3a4792c79a6d9e1666e3": {
+      "title": "EDC/CDMS Database Programming Strategy & Transformation Lead",
+      "company": "TFS HealthScience",
+      "first_seen": "2026-12-05T15:27:43.995204",
+      "score": 40.0
+    },
+    "41b61c1a058010477a86c5538c844f5e": {
+      "title": "Country Cluster Lead - Endocrinology and Metabolic Health - Western Europe",
+      "company": "Syneos Health Commercial Solutions",
+      "first_seen": "2026-12-05T15:27:43.995209",
+      "score": 40.0
+    },
+    "87ea0521db5bf4907563e05ad40226a5": {
+      "title": "Head of Commercial Partnerships (m/f/d)",
+      "company": "Lufthansa",
+      "first_seen": "2026-12-05T15:27:43.995212",
+      "score": 65.0
+    },
+    "d876b4d32002f0617c93968a2fc688f1": {
+      "title": "Global Vice President Product, R&D and Innovation (m/w/d)",
+      "company": "Siebenlist Personal GmbH",
+      "first_seen": "2026-12-05T15:27:43.995214",
+      "score": 40.0
+    },
+    "6c7d6aa1f943fa2ebfa04752547a37ff": {
+      "title": "Project Leader - Urinalysis & cobas ultra integrated solutions (Software, Cybersecurity)",
+      "company": "Roche",
+      "first_seen": "2026-12-05T15:27:43.995216",
+      "score": 50.0
     }
   },
-  "last_run": "2026-12-04T14:36:12.891617",
+  "last_run": "2026-12-05T15:27:43.995222",
   "stats": {
-    "total_seen": 326,
-    "total_reported": 2239
+    "total_seen": 322,
+    "total_reported": 2248
   }
 }
