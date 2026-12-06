@@ -1,107 +1,5 @@
 {
   "seen": {
-    "7aeaa8b603112bc9d6887ce551b9f9a9": {
-      "title": "Director, R&D \u2013 Surgical Intelligence",
-      "company": "Stryker",
-      "first_seen": "2026-11-06T14:02:49.435614",
-      "score": 50.0
-    },
-    "b9ef484c2763780b4ef5456349752527": {
-      "title": "Director, R&D \u2013 Surgical Intelligence",
-      "company": "Stryker",
-      "first_seen": "2026-11-06T14:02:49.435627",
-      "score": 50.0
-    },
-    "05573fb68e5bded3fefa5a2efca495cf": {
-      "title": "Chief of Staff (m/w/x)",
-      "company": "Doctorflix",
-      "first_seen": "2026-11-06T14:02:49.435631",
-      "score": 55.0
-    },
-    "4a76e35f8a29082e31940a9cc89edb53": {
-      "title": "Director Strategie Pharma - Transformation / Performance (m/w/d)",
-      "company": "MCI Deutschland",
-      "first_seen": "2026-11-06T14:02:49.435634",
-      "score": 40.0
-    },
-    "77e92e3dbc3b7c63c0f81b27069adffe": {
-      "title": "Strategy Director - OpenData",
-      "company": "Veeva Systems",
-      "first_seen": "2026-11-06T14:02:49.435636",
-      "score": 40.0
-    },
-    "04e8dd9face080bc4e81736854779e92": {
-      "title": "Director, Product Management",
-      "company": "coliquio",
-      "first_seen": "2026-11-06T14:02:49.435639",
-      "score": 40.0
-    },
-    "69620770e9df793ef5ad0e2022aea079": {
-      "title": "Director - LIMS Strategy - CPG & F&B",
-      "company": "Veeva Systems",
-      "first_seen": "2026-11-06T14:02:49.435642",
-      "score": 40.0
-    },
-    "d54f11678b00cd2486b831877f3eaa17": {
-      "title": "Country Manager-Germany",
-      "company": "BMC Medical",
-      "first_seen": "2026-11-06T14:02:49.435645",
-      "score": 55.0
-    },
-    "4c5fdb10f900e62dce81d2f2d9658130": {
-      "title": "(Senior) Regional Business Manager (m/w/d) im Bereich Electrophysiology Region Ostdeutschland und Berlin",
-      "company": "Johnson & Johnson MedTech",
-      "first_seen": "2026-11-06T14:02:49.435647",
-      "score": 40.0
-    },
-    "e35ceb459240aa4db6c1de8ce5d8804b": {
-      "title": "Head of Operations (m/w/x)",
-      "company": "Doctorflix",
-      "first_seen": "2026-11-06T14:02:49.435650",
-      "score": 55.0
-    },
-    "d2e47b8dd5295a110816d757b6755d08": {
-      "title": "Clinical Data Layer Lead (Germany)",
-      "company": "UCB",
-      "first_seen": "2026-11-06T14:02:49.435653",
-      "score": 40.0
-    },
-    "dff65303407da9d5220f5066b063c0f2": {
-      "title": "Director, Product Management",
-      "company": "coliquio",
-      "first_seen": "2026-11-06T14:02:49.435655",
-      "score": 40.0
-    },
-    "0d039c9230181ace5e113518cbcad901": {
-      "title": "Head of Channel & Partnerships (all genders)",
-      "company": "revel8",
-      "first_seen": "2026-11-06T14:02:49.435658",
-      "score": 40.0
-    },
-    "b40431bda4e0e5c9eb56aa9538f5f32e": {
-      "title": "Senior Director Early Clinical Development",
-      "company": "Novotech",
-      "first_seen": "2026-11-06T14:02:49.435661",
-      "score": 40.0
-    },
-    "357d39b0517fac003771dfd64756d7fc": {
-      "title": "(Senior) Director Market Access and Public Affairs (m/f/d)",
-      "company": "Idorsia Pharmaceuticals Ltd",
-      "first_seen": "2026-11-06T14:02:49.435663",
-      "score": 50.0
-    },
-    "3c4a682aab71c7c4beb1913c3a7a0493": {
-      "title": "Head of Preclinical Research & Development (m/f/d)",
-      "company": "Fresenius Kabi",
-      "first_seen": "2026-11-06T14:02:49.435666",
-      "score": 40.0
-    },
-    "5b7b8d9c2e5d005bb20a8f1c2de277d7": {
-      "title": "Head of Product & Innovation (f/m/x) - Nahrungserganzung | DTC & Retail",
-      "company": "BRAINEFFECT",
-      "first_seen": "2026-11-06T14:02:49.435668",
-      "score": 60.0
-    },
     "7b1ba9af5fcca302232913333fd3050b": {
       "title": "Director Strategic Business Development (m/w/d)",
       "company": "GEERS",
@@ -1931,11 +1829,47 @@
       "company": "Roche",
       "first_seen": "2026-12-05T15:27:43.995216",
       "score": 50.0
+    },
+    "0f5ed3256d0e04c5acccafcd004cbf80": {
+      "title": "Principal Business Consultant - Commercial",
+      "company": "Veeva Systems",
+      "first_seen": "2026-12-06T15:30:23.258546",
+      "score": 40.0
+    },
+    "d829f846fd425570457c3e42747bc2a5": {
+      "title": "Principal S/4HANA Transformation Consultant f\u00fcr Healthcare (m/w/d)",
+      "company": "Atos",
+      "first_seen": "2026-12-06T15:30:23.258576",
+      "score": 40.0
+    },
+    "fe3e903d25c5ddf62e2d8757a449eafb": {
+      "title": "Principal S/4HANA Transformation Consultant f\u00fcr Healthcare (m/w/d)",
+      "company": "Atos",
+      "first_seen": "2026-12-06T15:30:23.258581",
+      "score": 40.0
+    },
+    "34ff7253a00406f429ad1eb3f99734e7": {
+      "title": "Head of Production m/w/d",
+      "company": "HJH Personalberatung",
+      "first_seen": "2026-12-06T15:30:23.258584",
+      "score": 55.0
+    },
+    "dcf28fdc366d1cc3d0976409bbbc23ae": {
+      "title": "Principal Venture Development Manager (w/m/d)",
+      "company": "Enpal",
+      "first_seen": "2026-12-06T15:30:23.258586",
+      "score": 40.0
+    },
+    "cf5b9436ccec988600cf6ca21ab4c022": {
+      "title": "Senior Manager, Museum Partnerships - DACH",
+      "company": "Fever",
+      "first_seen": "2026-12-06T15:30:23.258589",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-05T15:27:43.995222",
+  "last_run": "2026-12-06T15:30:23.258597",
   "stats": {
-    "total_seen": 322,
-    "total_reported": 2248
+    "total_seen": 311,
+    "total_reported": 2254
   }
 }
