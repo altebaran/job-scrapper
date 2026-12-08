@@ -1,29 +1,5 @@
 {
   "seen": {
-    "ab87e9300ad82715ca44884fd7afa8b7": {
-      "title": "Associate Director, Business Strategy & Portfolio (Senior Program Manager) (f/m/d)",
-      "company": "AstraZeneca",
-      "first_seen": "2026-11-08T13:03:25.485531",
-      "score": 75.0
-    },
-    "70ba33752831136381ef2dbefdd85d28": {
-      "title": "Senior Manager, Life Sciences Consulting",
-      "company": "Genioo",
-      "first_seen": "2026-11-08T13:03:25.485543",
-      "score": 40.0
-    },
-    "03eede1a1858fbd8dab684d01d9c6fa8": {
-      "title": "Commercial Excellence & Sales Enablement Leader - Fluid Connectors (m/f/d)",
-      "company": "ST\u00c4UBLI",
-      "first_seen": "2026-11-08T13:03:25.485546",
-      "score": 40.0
-    },
-    "884772e66270beaa6f5dfaf6473a70bd": {
-      "title": "Senior Director Innovation Apparel - CD&I (m/f/d)",
-      "company": "adidas",
-      "first_seen": "2026-11-08T13:03:25.485548",
-      "score": 40.0
-    },
     "3dc98c4ad017e512f13e3aed455e57cc": {
       "title": "Director Commercial Germany",
       "company": "Exploris Health AG",
@@ -1907,11 +1883,107 @@
       "company": "Siemens",
       "first_seen": "2026-12-07T18:55:37.942675",
       "score": 40.0
+    },
+    "e574e351400efba7196df004f9e53763": {
+      "title": "Head of Revenue Growth Management",
+      "company": "Karo Healthcare",
+      "first_seen": "2026-12-08T17:58:29.240200",
+      "score": 50.0
+    },
+    "6d4ab8227a76af53836a1d9498716eac": {
+      "title": "Business Development Director, Market Access Insights",
+      "company": "IQVIA",
+      "first_seen": "2026-12-08T17:58:29.240217",
+      "score": 45.0
+    },
+    "8a7ebfab37d6e4e969d85902b39b90c2": {
+      "title": "Director / Vice President / Senior Vice President Business Development \u2013 Europe (gn)",
+      "company": "PROTEROS biostructures GmbH",
+      "first_seen": "2026-12-08T17:58:29.240220",
+      "score": 40.0
+    },
+    "44e75754da768d53f3a9d08d627264ca": {
+      "title": "Director of Business Development",
+      "company": "Peak3",
+      "first_seen": "2026-12-08T17:58:29.240222",
+      "score": 60.0
+    },
+    "1afec650345b224b5d4e5e607f9fac06": {
+      "title": "Director, Consumer, Healthcare and Finance, Large Customer Sales",
+      "company": "Google",
+      "first_seen": "2026-12-08T17:58:29.240225",
+      "score": 40.0
+    },
+    "b627ad8cec1819de6f0aa0fe74676690": {
+      "title": "Director, Consumer, Healthcare and Finance, Large Customer Sales",
+      "company": "Google",
+      "first_seen": "2026-12-08T17:58:29.240227",
+      "score": 40.0
+    },
+    "def304779984d3fe0874d0e84a5bb06b": {
+      "title": "Chief Operations Officer S\u00fcden (m/w/d) Radiologie",
+      "company": "Quartz Healthcare Germany",
+      "first_seen": "2026-12-08T17:58:29.240229",
+      "score": 40.0
+    },
+    "0c4a24e30e437fe928720fa6bd07ff72": {
+      "title": "Chief Operations Officer S\u00fcden (m/w/d) Radiologie",
+      "company": "Quartz Healthcare Germany",
+      "first_seen": "2026-12-08T17:58:29.240231",
+      "score": 40.0
+    },
+    "13c68cd627ee20aebbcd46f7e8cdf92a": {
+      "title": "Senior Director, Country Head Germany, Global Clinical Operations, Region EMEA",
+      "company": "BeOne Medicines",
+      "first_seen": "2026-12-08T17:58:29.240233",
+      "score": 40.0
+    },
+    "a251a417412bd3f41cca4bf2ce8c7c03": {
+      "title": "Leiter IT / pharmazeutische Produktion | MES, OOE, GxP, GMP, GAMP, FDA (mwd)",
+      "company": "Vesterling AG",
+      "first_seen": "2026-12-08T17:58:29.240235",
+      "score": 40.0
+    },
+    "379a1569f3db4e032421c8103e5d591e": {
+      "title": "Senior Manager Quality Assurance Telematik und ePrescription (m/w/d)",
+      "company": "Redcare Pharmacy",
+      "first_seen": "2026-12-08T17:58:29.240237",
+      "score": 40.0
+    },
+    "a05dd571a7884107ed399c76cb188d44": {
+      "title": "Head of Innovation",
+      "company": "ABB",
+      "first_seen": "2026-12-08T17:58:29.240240",
+      "score": 75.0
+    },
+    "b4f4849e9c8d7b60aecf666bf6f7b52d": {
+      "title": "Head of Laboratory - Analytical Development, Biopharmaceuticals",
+      "company": "Boehringer Ingelheim",
+      "first_seen": "2026-12-08T17:58:29.240242",
+      "score": 60.0
+    },
+    "4c816928d77bbd790fec8078af6245ae": {
+      "title": "Head of Product Management & Innovation (m/w/d)",
+      "company": "Lubeca L\u00fcbecker Marzipan-Fabrik v. Minden & Bruhns GmbH & Co. KG",
+      "first_seen": "2026-12-08T17:58:29.240244",
+      "score": 65.0
+    },
+    "b86442dd98081db68db2ef9de6c9a877": {
+      "title": "Therapeutic Strategy Lead, Cardiovascular, Renal, and Metabolism (M/W/D)",
+      "company": "IQVIA",
+      "first_seen": "2026-12-08T17:58:29.240246",
+      "score": 45.0
+    },
+    "bbe7e1d9dcfb302044a06e8ef1f98265": {
+      "title": "Head of Product Management & Innovation (m/w/d)",
+      "company": "Lubeca L\u00fcbecker Marzipan-Fabrik v. Minden & Bruhns GmbH & Co. KG",
+      "first_seen": "2026-12-08T17:58:29.240248",
+      "score": 65.0
     }
   },
-  "last_run": "2026-12-07T18:55:37.942679",
+  "last_run": "2026-12-08T17:58:29.240256",
   "stats": {
-    "total_seen": 318,
-    "total_reported": 2264
+    "total_seen": 330,
+    "total_reported": 2280
   }
 }
