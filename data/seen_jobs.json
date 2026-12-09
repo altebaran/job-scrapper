@@ -1,113 +1,5 @@
 {
   "seen": {
-    "3dc98c4ad017e512f13e3aed455e57cc": {
-      "title": "Director Commercial Germany",
-      "company": "Exploris Health AG",
-      "first_seen": "2026-11-09T15:47:07.329032",
-      "score": 40.0
-    },
-    "d2ed9b01db080124090cddf3d6f1be81": {
-      "title": "VP Sales & Business Development (m/w/d), 40 Std.",
-      "company": "AssistMe",
-      "first_seen": "2026-11-09T15:47:07.329045",
-      "score": 40.0
-    },
-    "fabe44bfdaee6257f987d0644912e28f": {
-      "title": "Commercial Director Oral Healthcare",
-      "company": "Inizio",
-      "first_seen": "2026-11-09T15:47:07.329048",
-      "score": 45.0
-    },
-    "d133a243ef075160e3be276f32f20910": {
-      "title": "Director - Strategy",
-      "company": "Veeva Systems",
-      "first_seen": "2026-11-09T15:47:07.329050",
-      "score": 40.0
-    },
-    "d67fc7032e2b5467c811204192fb9c3d": {
-      "title": "Director Pharma Sales & Market Access (m/w/d) Deutschland",
-      "company": "Careforce GmbH",
-      "first_seen": "2026-11-09T15:47:07.329052",
-      "score": 45.0
-    },
-    "18ca3e9ec14aadbeeaceb96bfa380e13": {
-      "title": "Head of Operations (all genders) in North Germany",
-      "company": "Dott",
-      "first_seen": "2026-11-09T15:47:07.329054",
-      "score": 55.0
-    },
-    "3be10f9295fba97f8de4e25de427dd6f": {
-      "title": "Head of Strategy and Revenue Ops \u2014 Partnerships",
-      "company": "GetYourGuide",
-      "first_seen": "2026-11-09T15:47:07.329056",
-      "score": 70.0
-    },
-    "c800e7d820313ca55400f5e7ee62f693": {
-      "title": "Manager / Senior Manager Inhouse Consulting - Data & AI Strategy",
-      "company": "Merck Group",
-      "first_seen": "2026-11-09T15:47:07.329058",
-      "score": 40.0
-    },
-    "cd761c20ea85de113a06097f0fccefae": {
-      "title": "Director Clinical Data Management & Biostatistics",
-      "company": "VERTANICAL",
-      "first_seen": "2026-11-09T15:47:07.329060",
-      "score": 40.0
-    },
-    "7df8a253b1dd79479731477ff318342e": {
-      "title": "Director Clinical Strategy",
-      "company": "VERTANICAL",
-      "first_seen": "2026-11-09T15:47:07.329061",
-      "score": 45.0
-    },
-    "55c9439ce2de6213bae24bd43f2b9ef5": {
-      "title": "Senior Manager Marketplace Data Analytics & Operational Excellence (m/f/d)",
-      "company": "Redcare Pharmacy",
-      "first_seen": "2026-11-09T15:47:07.329063",
-      "score": 40.0
-    },
-    "dc4158cab8450d08edd21c871798c15a": {
-      "title": "Head of Growth Professional Services",
-      "company": "Jobgether",
-      "first_seen": "2026-11-09T15:47:07.329065",
-      "score": 60.0
-    },
-    "2a9485d8d3d8805a53d3a35552a1429f": {
-      "title": "Director (Associate / Senior) \u2013 Business Development",
-      "company": "ChemPartner",
-      "first_seen": "2026-11-09T15:47:07.329067",
-      "score": 40.0
-    },
-    "3bbe557d9e59c7f790848e7cda7f29d0": {
-      "title": "Country Manager (m/f/d) BeNeLux",
-      "company": "Julius Hoesch GmbH & Co. KG",
-      "first_seen": "2026-11-09T15:47:07.329069",
-      "score": 55.0
-    },
-    "7a3b3c674f510a6146c65f90ec090dba": {
-      "title": "Cluster Lead Life Sciences (m/w/d)",
-      "company": "Futury",
-      "first_seen": "2026-11-09T15:47:07.329071",
-      "score": 40.0
-    },
-    "06586243d2694a7464ae1b69554028ab": {
-      "title": "Director of Partnerships",
-      "company": "GetYourGuide",
-      "first_seen": "2026-11-09T15:47:07.329072",
-      "score": 40.0
-    },
-    "423e25c0bb08b35a4352fb22f8159cbd": {
-      "title": "Head of Product & Innovation Management Science & Activity Toys (m/w/d)",
-      "company": "KOSMOS",
-      "first_seen": "2026-11-09T15:47:07.329074",
-      "score": 60.0
-    },
-    "fba43b7b62d941261e2dc24debc245c6": {
-      "title": "Director Clinical Development",
-      "company": "VERTANICAL",
-      "first_seen": "2026-11-09T15:47:07.329076",
-      "score": 40.0
-    },
     "b3679ff575445eab2c3ec73c967bddae": {
       "title": "Senior Director, Strategic & Market Access - Germany",
       "company": "Kintiga",
@@ -1979,11 +1871,77 @@
       "company": "Lubeca L\u00fcbecker Marzipan-Fabrik v. Minden & Bruhns GmbH & Co. KG",
       "first_seen": "2026-12-08T17:58:29.240248",
       "score": 65.0
+    },
+    "f4dc9ab2b8568a067fb7c0aa424acb9f": {
+      "title": "Regional General Manager (m/f/d) DACH & BeNeLux, Molecular Diagnostics",
+      "company": "Abbott",
+      "first_seen": "2026-12-09T20:22:07.984142",
+      "score": 75.0
+    },
+    "75095835468dd1f33dc7053a961be3b3": {
+      "title": "Global Client Director Healthcare & Life Sciences (all genders)",
+      "company": "valantic",
+      "first_seen": "2026-12-09T20:22:07.984155",
+      "score": 45.0
+    },
+    "e73cd888dde82ea47459daa44f52e8d8": {
+      "title": "Business Development Director, Market Access Insights",
+      "company": "IQVIA",
+      "first_seen": "2026-12-09T20:22:07.984158",
+      "score": 45.0
+    },
+    "f2cfe91b83bd0de012719a0ec5909b22": {
+      "title": "Commercial Director - Hannover (m/f/d)",
+      "company": "Sanoptis",
+      "first_seen": "2026-12-09T20:22:07.984161",
+      "score": 40.0
+    },
+    "87f52a9132dd290b88d9daec9129b375": {
+      "title": "Head of Growth & Business Development SAP Data & AI (m/w/d)",
+      "company": "Computer Futures",
+      "first_seen": "2026-12-09T20:22:07.984164",
+      "score": 65.0
+    },
+    "67272abad094a276a2b0f1a89783256b": {
+      "title": "Head of Operations (m/w/d)",
+      "company": "LAO Leitungsauskunft",
+      "first_seen": "2026-12-09T20:22:07.984166",
+      "score": 55.0
+    },
+    "0bf6328ed167daf163f8c7542c782c5e": {
+      "title": "Head of Commercial Operations & Transformation (m/w/d)",
+      "company": "KIENBAUM EXECUTIVE CONSULTANTS INTERNATIONAL GMBH",
+      "first_seen": "2026-12-09T20:22:07.984169",
+      "score": 60.0
+    },
+    "14f488978498e986adc8588743467895": {
+      "title": "Associate Director - Sales Force Effectiveness (m/w/d)",
+      "company": "IQVIA",
+      "first_seen": "2026-12-09T20:22:07.984172",
+      "score": 55.0
+    },
+    "ce3b105911e587d91b3ce111e82a389f": {
+      "title": "Technology Lead Commercial / CRM (m/w/d)",
+      "company": "Bionorica SE",
+      "first_seen": "2026-12-09T20:22:07.984174",
+      "score": 40.0
+    },
+    "3136684b100360ffd21c6df2ed97c94d": {
+      "title": "Head of Sales Germany \u2013 Specialty Pharma (m/w/d) - DE880745/LI",
+      "company": "Morgan Philips Group",
+      "first_seen": "2026-12-09T20:22:07.984177",
+      "score": 40.0
+    },
+    "dc1faf22c9db58bbb2b718bd7cdd2baf": {
+      "title": "Head of Sales and Business Development",
+      "company": "Amberg Engineering",
+      "first_seen": "2026-12-09T20:22:07.984180",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-08T17:58:29.240256",
+  "last_run": "2026-12-09T20:22:07.984186",
   "stats": {
-    "total_seen": 330,
-    "total_reported": 2280
+    "total_seen": 323,
+    "total_reported": 2291
   }
 }
