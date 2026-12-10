@@ -1,35 +1,5 @@
 {
   "seen": {
-    "b3679ff575445eab2c3ec73c967bddae": {
-      "title": "Senior Director, Strategic & Market Access - Germany",
-      "company": "Kintiga",
-      "first_seen": "2026-11-10T14:40:41.213166",
-      "score": 40.0
-    },
-    "ac0154a4938286b484a0fdf1e316b4c9": {
-      "title": "Head of Operations (m/w/x)",
-      "company": "Doctorflix",
-      "first_seen": "2026-11-10T14:40:41.213177",
-      "score": 55.0
-    },
-    "5c6cc6fdb6310ef62b01e2991d807c5f": {
-      "title": "Head of Business Development",
-      "company": "Cencora | 3PL | DACH",
-      "first_seen": "2026-11-10T14:40:41.213180",
-      "score": 60.0
-    },
-    "1e196658ce8cd5cff55b031fdc7faaf1": {
-      "title": "Director Operations (m/w/d) Bauberatung",
-      "company": "encoviva",
-      "first_seen": "2026-11-10T14:40:41.213182",
-      "score": 50.0
-    },
-    "47e660982ee5fb4324419fd550618209": {
-      "title": "Candidate Guidance on AI Use",
-      "company": "AstraZeneca Innovation",
-      "first_seen": "2026-11-10T14:40:41.213183",
-      "score": 40.0
-    },
     "6f4a9d78fb44cafc94254aa49dd0fed4": {
       "title": "Healthcare & Life Sciences Principal, EMEA",
       "company": "Everpure",
@@ -1937,11 +1907,53 @@
       "company": "Amberg Engineering",
       "first_seen": "2026-12-09T20:22:07.984180",
       "score": 40.0
+    },
+    "ba8c7adc6ab2968878e9c34886896f0f": {
+      "title": "Head of CoC (w/m/d) Clinical Evidence Generation",
+      "company": "B. Braun Group",
+      "first_seen": "2026-12-10T22:16:36.229945",
+      "score": 40.0
+    },
+    "008ef0a9564cfb5f21e26b7c1b851a11": {
+      "title": "Senior Manager (m/f/d) \u2013 Digital Health Ecosystem & Partnerships, Europe",
+      "company": "Huawei",
+      "first_seen": "2026-12-10T22:16:36.229955",
+      "score": 45.0
+    },
+    "b4f1619af8dd469e86b54fe8f46b0e62": {
+      "title": "Head of Product",
+      "company": "REMATIQ",
+      "first_seen": "2026-12-10T22:16:36.229957",
+      "score": 55.0
+    },
+    "f8fc54b7107be68d4d10d0052dbf0b04": {
+      "title": "Commercial Director - Hamburg (m/f/d)",
+      "company": "Sanoptis",
+      "first_seen": "2026-12-10T22:16:36.229959",
+      "score": 40.0
+    },
+    "ae3a186794b99deb34eea9780c4cf52b": {
+      "title": "Commercial Director - Hamburg (m/f/d)",
+      "company": "Sanoptis",
+      "first_seen": "2026-12-10T22:16:36.229960",
+      "score": 40.0
+    },
+    "ff9a46c531ffe8ca18c8b84538c16401": {
+      "title": "Head of M&A and Business Development (w/m/d)",
+      "company": "Eppendorf",
+      "first_seen": "2026-12-10T22:16:36.229962",
+      "score": 40.0
+    },
+    "47e660982ee5fb4324419fd550618209": {
+      "title": "Candidate Guidance on AI Use",
+      "company": "AstraZeneca Innovation",
+      "first_seen": "2026-12-10T22:16:36.229963",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-09T20:22:07.984186",
+  "last_run": "2026-12-10T22:16:36.229973",
   "stats": {
-    "total_seen": 323,
-    "total_reported": 2291
+    "total_seen": 325,
+    "total_reported": 2298
   }
 }
