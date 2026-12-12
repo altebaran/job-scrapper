@@ -1,88 +1,71 @@
-# 🎯 Daily Job Report — 2026-12-11
+# 🎯 Daily Job Report — 2026-12-12
 
-**12** new matches | **0** high relevance
+**10** new matches | **0** high relevance
 
 ---
 
-### 1. 🟡 Head of Business Development
-**Advanced Resource Managers** · 📍 Greater Munich Metropolitan Area · Score: 60/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-business-development-at-advanced-resource-managers-4501371356)
-  - Title match: 'head of business development'
-  - Keywords (1): business development
-  - Location: 'munich'
-
-### 2. 🟡 Head of Operations & Business (m/w/d) – Medizintechnik-Startup
-**OMEX MedTec** · 📍 Hamburg, Germany · Score: 60/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-operations-business-m-w-d-%E2%80%93-medizintechnik-startup-at-omex-medtec-4499197427)
-  - Title match: 'head of operations'
-  - Keywords (1): startup
-  - Location: 'germany'
-
-### 3. 🟡 Head of Operations (m/w/d), Vertical AI Startup
-**MeisterPfad** · 📍 Berlin, Berlin, Germany · Score: 60/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-operations-m-w-d-vertical-ai-startup-at-meisterpfad-4499125842)
-  - Title match: 'head of operations'
-  - Keywords (1): startup
-  - Location: 'germany'
-
-### 4. 🟡 Interim Associate Director IT Governance (m/f/d)
-**Redcare Pharmacy** · 📍 Cologne, North Rhine-Westphalia, Germany · Score: 60/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/interim-associate-director-it-governance-m-f-d-at-redcare-pharmacy-4483049641)
-  - Title match: 'associate director'
+### 1. 🟡 Chief of Staff - Strategie / Transformation / Pharma (m/w/d)
+**Workwise** · 📍 Ismaning, Bavaria, Germany · Score: 60/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/chief-of-staff-strategie-transformation-pharma-m-w-d-at-workwise-4499511648)
+  - Title match: 'chief of staff'
   - Keywords (1): pharma
   - Location: 'germany'
 
-### 5. 🟡 Head of Channel Operations - Point of Care Diagnostics (f/m/d)
-**Siemens Healthineers** · 📍 Eschborn, Hesse, Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-channel-operations-point-of-care-diagnostics-f-m-d-at-siemens-healthineers-4499132977)
-  - Seniority match: 'head of'
-  - Keywords (1): diagnostics
+### 2. 🟡 Regional Director, Engineering - Clinical Trials
+**Thermo Fisher Scientific** · 📍 Germany · Score: 60/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/regional-director-engineering-clinical-trials-at-thermo-fisher-scientific-4499564172)
+  - Title match: 'regional director'
+  - Keywords (1): clinical
   - Location: 'germany'
-  - Target company: Siemens Healthineers Digital
 
-### 6. 🟡 Head of Operations (m/w/d) – 100 % Remote
-**Nature Heart** · 📍 Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-operations-m-w-d-%E2%80%93-100-%25-remote-at-nature-heart-4501364793)
+### 3. 🟡 Head of Operations (gn)
+**Konen & Lorenzen Recruitment Consultants** · 📍 Frankfurt am Main, Hesse, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-operations-gn-at-konen-lorenzen-recruitment-consultants-4499553814)
   - Title match: 'head of operations'
   - Location: 'germany'
 
-### 7. 🟡 Associate Director Biostatistics, Program Lead*
-**Immatics** · 📍 Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/associate-director-biostatistics-program-lead-at-immatics-4501500008)
+### 4. 🟡 Head of Operations & Retail (m/w/d)
+**HEY HOLY | B Corp** · 📍 Frankfurt, Hesse, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-operations-retail-m-w-d-at-hey-holy-b-corp-4499574314)
+  - Title match: 'head of operations'
+  - Location: 'germany'
+
+### 5. 🟡 Associate Director Protein & ADC Drug Product
+**BioNTech SE** · 📍 Frankfurt Rhine-Main Metropolitan Area · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/associate-director-protein-adc-drug-product-at-biontech-se-4492950759)
   - Title match: 'associate director'
+  - Location: 'frankfurt'
+
+### 6. 🟡 Head of Product Portfolio Development (m/f/d)
+**Speira** · 📍 Troisdorf, North Rhine-Westphalia, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-product-portfolio-development-m-f-d-at-speira-4501535663)
+  - Title match: 'head of product'
   - Location: 'germany'
 
-### 8. ⚪ Director, Business Development CRO Services
-**WuXi Biologics** · 📍 Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-business-development-cro-services-at-wuxi-biologics-4500138306)
-  - Seniority match: 'director'
-  - Keywords (1): business development
-  - Location: 'germany'
-
-### 9. ⚪ Head of Homecare Business Germany - Healthcare
-**Mercuri Urval** · 📍 Osnabrück, Lower Saxony, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-homecare-business-germany-healthcare-at-mercuri-urval-4501373871)
+### 7. 🟡 Head of Health Management Germany
+**Boehringer Ingelheim** · 📍 Biberach, Baden-Württemberg, Germany · Score: 50/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-health-management-germany-at-boehringer-ingelheim-4492957912)
   - Seniority match: 'head of'
-  - Keywords (1): healthcare
   - Location: 'germany'
+  - Target company: Boehringer Ingelheim Digital Lab
 
-### 10. ⚪ Director Commercial Development (m/f/d)
-**Merivo** · 📍 Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-commercial-development-m-f-d-at-merivo-4500837831)
+### 8. ⚪ Vice President/Director - Quality Strategy - CPG
+**Veeva Systems** · 📍 Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/vice-president-director-quality-strategy-cpg-at-veeva-systems-4500561743)
   - Seniority match: 'director'
-  - Keywords (1): commercial
+  - Keywords (1): strategy
   - Location: 'germany'
 
-### 11. ⚪ Join Our Talent Community for Medical & Commercial Leadership Opportunities - DACH
-**AbbVie** · 📍 Wiesbaden, Hesse, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/join-our-talent-community-for-medical-commercial-leadership-opportunities-dach-at-abbvie-4474980268)
-  - Seniority match: 'lead'
-  - Keywords (1): commercial
+### 9. ⚪ Sales Director – New Business, Life Sciences
+**Fusion Consulting** · 📍 Frankfurt, Hesse, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/sales-director-%E2%80%93-new-business-life-sciences-at-fusion-consulting-4485350975)
+  - Seniority match: 'director'
+  - Keywords (1): life sciences
   - Location: 'germany'
 
-### 12. ⚪ VP, Strategic Partnerships (Insurance & Claims)
-**Jobgether** · 📍 Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/vp-strategic-partnerships-insurance-claims-at-jobgether-4500144363)
-  - Seniority match: 'vp'
-  - Keywords (1): partnerships
+### 10. ⚪ Head of Sales & Business Development – DACH / Benelux
+**Hanwha Defence Deutschland GmbH** · 📍 Berlin, Berlin, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-sales-business-development-%E2%80%93-dach-benelux-at-hanwha-defence-deutschland-gmbh-4499550500)
+  - Seniority match: 'head of'
+  - Keywords (1): business development
   - Location: 'germany'

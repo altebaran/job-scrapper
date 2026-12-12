@@ -1,77 +1,5 @@
 {
   "seen": {
-    "1cadef9c4adc74e57307ded3f1d298dd": {
-      "title": "Managing Director & Business Development \u2013 Join an Impact Startup in Mobile Eye Care",
-      "company": "Johannes Vegt / permo",
-      "first_seen": "2026-11-12T14:57:27.501922",
-      "score": 45.0
-    },
-    "06ae2b4dc860c773176d8bf1b33cc12e": {
-      "title": "Country Manager - Germany",
-      "company": "3-D Matrix EMEA",
-      "first_seen": "2026-11-12T14:57:27.501939",
-      "score": 55.0
-    },
-    "bbc4233344d6b77a1c310ce055339990": {
-      "title": "Director, Business Development, IQVIA Laboratories",
-      "company": "IQVIA Laboratories",
-      "first_seen": "2026-11-12T14:57:27.501943",
-      "score": 40.0
-    },
-    "8295f19cc703f5da46b2eff70a6204f6": {
-      "title": "Business Unit Director Healthcare \u2013 M/F",
-      "company": "Alcimed",
-      "first_seen": "2026-11-12T14:57:27.501947",
-      "score": 40.0
-    },
-    "8f633ce6d886614c86ca90e683a00ebd": {
-      "title": "Director Sales Enterprise Healthcare m/f/d",
-      "company": "ATOSS Software SE",
-      "first_seen": "2026-11-12T14:57:27.501950",
-      "score": 40.0
-    },
-    "1b4b91de26f1f208daae3123655ac498": {
-      "title": "Director, Commercial Capabilities - Europe 1",
-      "company": "Teva Pharmaceuticals",
-      "first_seen": "2026-11-12T14:57:27.501953",
-      "score": 50.0
-    },
-    "9f7843a367da28c397f8dc422bcea4e7": {
-      "title": "Lead Solution Consultant - Life Sciences",
-      "company": "Celonis",
-      "first_seen": "2026-11-12T14:57:27.501955",
-      "score": 40.0
-    },
-    "0c8de074128a3a5070fac25a0896d193": {
-      "title": "Head of Sales & Business Development \u2013 DACH / Benelux",
-      "company": "Hanwha Defence Deutschland GmbH",
-      "first_seen": "2026-11-12T14:57:27.501958",
-      "score": 40.0
-    },
-    "12673792637d4c1d3d3ed0d8a86c92b4": {
-      "title": "Senior Manager Strategic Brand Partnerships (w/d/m) - Healthcare & Pharma",
-      "company": "SPORTFIVE",
-      "first_seen": "2026-11-12T14:57:27.501961",
-      "score": 50.0
-    },
-    "0b3bfb2c351287e79856b2e546875f3f": {
-      "title": "Head of In Vitro Pharmacology",
-      "company": "PROTEROS biostructures GmbH",
-      "first_seen": "2026-11-12T14:57:27.501964",
-      "score": 40.0
-    },
-    "c9a63049e19a2f380b6e7961dbdb7699": {
-      "title": "VP Product Innovation & Systems Engineering (m/w/d)",
-      "company": "Kienbaum",
-      "first_seen": "2026-11-12T14:57:27.501967",
-      "score": 40.0
-    },
-    "58677fefd71e43b2df41ee88bf7d6c64": {
-      "title": "Head of Product Management & Innovation (m/w/d)",
-      "company": "DSJ Global",
-      "first_seen": "2026-11-12T14:57:27.501969",
-      "score": 65.0
-    },
     "c5bfedb2f226a30ba752ee79f5c4ce90": {
       "title": "Director Strategie Pharma - Transformation / Performance (m/w/d)",
       "company": "MCI Deutschland",
@@ -1961,11 +1889,71 @@
       "company": "Jobgether",
       "first_seen": "2026-12-11T23:08:02.736587",
       "score": 40.0
+    },
+    "727df6422209d0cb9624262938ed9fee": {
+      "title": "Chief of Staff - Strategie / Transformation / Pharma (m/w/d)",
+      "company": "Workwise",
+      "first_seen": "2026-12-12T21:53:54.078588",
+      "score": 60.0
+    },
+    "9410d84a02e582ed28414f8e9390b0dd": {
+      "title": "Head of Health Management Germany",
+      "company": "Boehringer Ingelheim",
+      "first_seen": "2026-12-12T21:53:54.078601",
+      "score": 50.0
+    },
+    "cf33718ca21a026e59c174f408c15c6e": {
+      "title": "Vice President/Director - Quality Strategy - CPG",
+      "company": "Veeva Systems",
+      "first_seen": "2026-12-12T21:53:54.078603",
+      "score": 40.0
+    },
+    "d22ba261e8ba5e0951e871bf5e8caa5a": {
+      "title": "Sales Director \u2013 New Business, Life Sciences",
+      "company": "Fusion Consulting",
+      "first_seen": "2026-12-12T21:53:54.078605",
+      "score": 40.0
+    },
+    "b2fe37965e146869fc01692f2ad351b7": {
+      "title": "Head of Operations (gn)",
+      "company": "Konen & Lorenzen Recruitment Consultants",
+      "first_seen": "2026-12-12T21:53:54.078606",
+      "score": 55.0
+    },
+    "8351390e7aa564f789778ae186091f82": {
+      "title": "Head of Operations & Retail (m/w/d)",
+      "company": "HEY HOLY | B Corp",
+      "first_seen": "2026-12-12T21:53:54.078608",
+      "score": 55.0
+    },
+    "bb673d8b58e36350eb9b74400690ae37": {
+      "title": "Regional Director, Engineering - Clinical Trials",
+      "company": "Thermo Fisher Scientific",
+      "first_seen": "2026-12-12T21:53:54.078609",
+      "score": 60.0
+    },
+    "da8f94273f53f16fff57fb9a1099fa1c": {
+      "title": "Associate Director Protein & ADC Drug Product",
+      "company": "BioNTech SE",
+      "first_seen": "2026-12-12T21:53:54.078611",
+      "score": 55.0
+    },
+    "bdde83427da8264eff67fc6c7426d3fd": {
+      "title": "Head of Sales & Business Development \u2013 DACH / Benelux",
+      "company": "Hanwha Defence Deutschland GmbH",
+      "first_seen": "2026-12-12T21:53:54.078612",
+      "score": 40.0
+    },
+    "8ba82e35a026db1f0af8c513d616e6dd": {
+      "title": "Head of Product Portfolio Development (m/f/d)",
+      "company": "Speira",
+      "first_seen": "2026-12-12T21:53:54.078614",
+      "score": 55.0
     }
   },
-  "last_run": "2026-12-11T23:08:02.736592",
+  "last_run": "2026-12-12T21:53:54.078620",
   "stats": {
-    "total_seen": 327,
-    "total_reported": 2310
+    "total_seen": 325,
+    "total_reported": 2320
   }
 }
