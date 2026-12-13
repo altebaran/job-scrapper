@@ -1,59 +1,5 @@
 {
   "seen": {
-    "c5bfedb2f226a30ba752ee79f5c4ce90": {
-      "title": "Director Strategie Pharma - Transformation / Performance (m/w/d)",
-      "company": "MCI Deutschland",
-      "first_seen": "2026-11-13T14:22:39.116768",
-      "score": 40.0
-    },
-    "803a35c6eaed0aa6142f7505d970056b": {
-      "title": "Director Indirect Sales & Partnerships (x/f/m)",
-      "company": "Doctolib",
-      "first_seen": "2026-11-13T14:22:39.116779",
-      "score": 55.0
-    },
-    "e0acafa0bfa98fc08c1d2e2394e24df9": {
-      "title": "Product Strategy Lead (x/f/m)",
-      "company": "Doctolib",
-      "first_seen": "2026-11-13T14:22:39.116782",
-      "score": 55.0
-    },
-    "e063b10d7d88350f252ecea3f63e0f44": {
-      "title": "Director Business Development - Oncology",
-      "company": "TFS HealthScience",
-      "first_seen": "2026-11-13T14:22:39.116784",
-      "score": 40.0
-    },
-    "c18c606392a0457bd45aeca626c34e7d": {
-      "title": "Director - Business Development",
-      "company": "Rocket Lab",
-      "first_seen": "2026-11-13T14:22:39.116786",
-      "score": 40.0
-    },
-    "429d920b4a4ae77361254b2a3a9d16a1": {
-      "title": "Head of Operations & Retail (m/w/d)",
-      "company": "HEY HOLY | B Corp",
-      "first_seen": "2026-11-13T14:22:39.116788",
-      "score": 55.0
-    },
-    "783f46a25493289ed859ae2f089e0689": {
-      "title": "Lead AI Technology Consultant",
-      "company": "Roche",
-      "first_seen": "2026-11-13T14:22:39.116790",
-      "score": 50.0
-    },
-    "695a594bd4110a0df1eb4c2ab04a1a58": {
-      "title": "Senior Director - Product Management - EU Veeva Nitro",
-      "company": "Veeva Systems",
-      "first_seen": "2026-11-13T14:22:39.116791",
-      "score": 40.0
-    },
-    "9e7176de6af4d949f81a5a2115cc2dda": {
-      "title": "VP Business Development - Biologicals",
-      "company": "Yara International",
-      "first_seen": "2026-11-13T14:22:39.116793",
-      "score": 60.0
-    },
     "d5b3a8c8200a2294a6de63d7ded4d9ef": {
       "title": "Chief of Staff (m/w/x)",
       "company": "Doctorflix",
@@ -1949,11 +1895,47 @@
       "company": "Speira",
       "first_seen": "2026-12-12T21:53:54.078614",
       "score": 55.0
+    },
+    "9019e970af64fe8f8e95216b98e4112f": {
+      "title": "Teamlead Product Management - Image to Report Host (w/m/d)",
+      "company": "Siemens Healthineers",
+      "first_seen": "2026-12-13T21:11:02.181993",
+      "score": 55.0
+    },
+    "6e5d7af807da835b263e9b3b7b113cb1": {
+      "title": "Lead Consultant (all genders) Digital Transformation",
+      "company": "valantic",
+      "first_seen": "2026-12-13T21:11:02.182004",
+      "score": 40.0
+    },
+    "18fb29efb14b0c9e7107be49136635bd": {
+      "title": "Teamleiter:in Projektmanagement und Applikation f\u00fcr radiologische Software (RIS)",
+      "company": "MedTec Healthcare Recruitment",
+      "first_seen": "2026-12-13T21:11:02.182006",
+      "score": 40.0
+    },
+    "cf7ed3b109be4d4f303cb51a909433ce": {
+      "title": "Chief of Staff Operations Performance (m/w/d)",
+      "company": "Dastex Group GmbH",
+      "first_seen": "2026-12-13T21:11:02.182009",
+      "score": 55.0
+    },
+    "0443550c4d279445833bc06d348ff0b5": {
+      "title": "Associate Director, Consolidation and Reporting (m/f/d)",
+      "company": "Redcare Pharmacy",
+      "first_seen": "2026-12-13T21:11:02.182011",
+      "score": 60.0
+    },
+    "707c5029202bc8d2a99e981eaa309e5d": {
+      "title": "Head of Department Innovation Planning (w/m/d)",
+      "company": "Endress+Hauser Group",
+      "first_seen": "2026-12-13T21:11:02.182013",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-12T21:53:54.078620",
+  "last_run": "2026-12-13T21:11:02.182019",
   "stats": {
-    "total_seen": 325,
-    "total_reported": 2320
+    "total_seen": 322,
+    "total_reported": 2326
   }
 }

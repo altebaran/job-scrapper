@@ -1,71 +1,47 @@
-# 🎯 Daily Job Report — 2026-12-12
+# 🎯 Daily Job Report — 2026-12-13
 
-**10** new matches | **0** high relevance
+**6** new matches | **0** high relevance
 
 ---
 
-### 1. 🟡 Chief of Staff - Strategie / Transformation / Pharma (m/w/d)
-**Workwise** · 📍 Ismaning, Bavaria, Germany · Score: 60/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/chief-of-staff-strategie-transformation-pharma-m-w-d-at-workwise-4499511648)
-  - Title match: 'chief of staff'
+### 1. 🟡 Associate Director, Consolidation and Reporting (m/f/d)
+**Redcare Pharmacy** · 📍 Cologne, North Rhine-Westphalia, Germany · Score: 60/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/associate-director-consolidation-and-reporting-m-f-d-at-redcare-pharmacy-4475238856)
+  - Title match: 'associate director'
   - Keywords (1): pharma
   - Location: 'germany'
 
-### 2. 🟡 Regional Director, Engineering - Clinical Trials
-**Thermo Fisher Scientific** · 📍 Germany · Score: 60/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/regional-director-engineering-clinical-trials-at-thermo-fisher-scientific-4499564172)
-  - Title match: 'regional director'
-  - Keywords (1): clinical
+### 2. 🟡 Teamlead Product Management - Image to Report Host (w/m/d)
+**Siemens Healthineers** · 📍 Forchheim, Bavaria, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/teamlead-product-management-image-to-report-host-w-m-d-at-siemens-healthineers-4499900068)
+  - Seniority match: 'lead'
+  - Keywords (1): product management
+  - Location: 'germany'
+  - Target company: Siemens Healthineers Digital
+
+### 3. 🟡 Chief of Staff Operations Performance (m/w/d)
+**Dastex Group GmbH** · 📍 Grünwald, Bavaria, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/chief-of-staff-operations-performance-m-w-d-at-dastex-group-gmbh-4499592975)
+  - Title match: 'chief of staff'
   - Location: 'germany'
 
-### 3. 🟡 Head of Operations (gn)
-**Konen & Lorenzen Recruitment Consultants** · 📍 Frankfurt am Main, Hesse, Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-operations-gn-at-konen-lorenzen-recruitment-consultants-4499553814)
-  - Title match: 'head of operations'
+### 4. ⚪ Lead Consultant (all genders) Digital Transformation
+**valantic** · 📍 Dreieich, Hesse, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/lead-consultant-all-genders-digital-transformation-at-valantic-4430200730)
+  - Seniority match: 'lead'
+  - Keywords (1): digital transformation
   - Location: 'germany'
 
-### 4. 🟡 Head of Operations & Retail (m/w/d)
-**HEY HOLY | B Corp** · 📍 Frankfurt, Hesse, Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-operations-retail-m-w-d-at-hey-holy-b-corp-4499574314)
-  - Title match: 'head of operations'
+### 5. ⚪ Teamleiter:in Projektmanagement und Applikation für radiologische Software (RIS)
+**MedTec Healthcare Recruitment** · 📍 North Rhine-Westphalia, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/teamleiter-in-projektmanagement-und-applikation-f%C3%BCr-radiologische-software-ris-at-medtec-healthcare-recruitment-4500912627)
+  - Seniority match: 'leiter'
+  - Keywords (1): healthcare
   - Location: 'germany'
 
-### 5. 🟡 Associate Director Protein & ADC Drug Product
-**BioNTech SE** · 📍 Frankfurt Rhine-Main Metropolitan Area · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/associate-director-protein-adc-drug-product-at-biontech-se-4492950759)
-  - Title match: 'associate director'
-  - Location: 'frankfurt'
-
-### 6. 🟡 Head of Product Portfolio Development (m/f/d)
-**Speira** · 📍 Troisdorf, North Rhine-Westphalia, Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-product-portfolio-development-m-f-d-at-speira-4501535663)
-  - Title match: 'head of product'
-  - Location: 'germany'
-
-### 7. 🟡 Head of Health Management Germany
-**Boehringer Ingelheim** · 📍 Biberach, Baden-Württemberg, Germany · Score: 50/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-health-management-germany-at-boehringer-ingelheim-4492957912)
+### 6. ⚪ Head of Department Innovation Planning (w/m/d)
+**Endress+Hauser Group** · 📍 Nesselwang, Bavaria, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-department-innovation-planning-w-m-d-at-endress%2Bhauser-group-4422356691)
   - Seniority match: 'head of'
-  - Location: 'germany'
-  - Target company: Boehringer Ingelheim Digital Lab
-
-### 8. ⚪ Vice President/Director - Quality Strategy - CPG
-**Veeva Systems** · 📍 Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/vice-president-director-quality-strategy-cpg-at-veeva-systems-4500561743)
-  - Seniority match: 'director'
-  - Keywords (1): strategy
-  - Location: 'germany'
-
-### 9. ⚪ Sales Director – New Business, Life Sciences
-**Fusion Consulting** · 📍 Frankfurt, Hesse, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/sales-director-%E2%80%93-new-business-life-sciences-at-fusion-consulting-4485350975)
-  - Seniority match: 'director'
-  - Keywords (1): life sciences
-  - Location: 'germany'
-
-### 10. ⚪ Head of Sales & Business Development – DACH / Benelux
-**Hanwha Defence Deutschland GmbH** · 📍 Berlin, Berlin, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-sales-business-development-%E2%80%93-dach-benelux-at-hanwha-defence-deutschland-gmbh-4499550500)
-  - Seniority match: 'head of'
-  - Keywords (1): business development
+  - Keywords (1): innovation
   - Location: 'germany'
