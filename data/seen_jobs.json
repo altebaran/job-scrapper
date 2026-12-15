@@ -1,137 +1,5 @@
 {
   "seen": {
-    "d5b3a8c8200a2294a6de63d7ded4d9ef": {
-      "title": "Chief of Staff (m/w/x)",
-      "company": "Doctorflix",
-      "first_seen": "2026-11-14T13:17:45.687102",
-      "score": 55.0
-    },
-    "f8ffff54bd5bfc6c4a6bb6c2b46918cb": {
-      "title": "Director \u2013 Strategy, Data & AI (f/m/d)",
-      "company": "Fusion Consulting",
-      "first_seen": "2026-11-14T13:17:45.687117",
-      "score": 40.0
-    },
-    "c8752a59184b6de43c679da5a0f2f693": {
-      "title": "Head of Operations (m/w/x)",
-      "company": "Doctorflix",
-      "first_seen": "2026-11-14T13:17:45.687121",
-      "score": 55.0
-    },
-    "4a217d75a7371ed6f4f9485c8f750978": {
-      "title": "Principal S/4HANA Transformation Consultant f\u00fcr Healthcare (m/w/d)",
-      "company": "Atos",
-      "first_seen": "2026-11-14T13:17:45.687124",
-      "score": 40.0
-    },
-    "1433b3b859c7e834631e49216e5e8953": {
-      "title": "Principal S/4HANA Transformation Consultant f\u00fcr Healthcare (m/w/d)",
-      "company": "Atos",
-      "first_seen": "2026-11-14T13:17:45.687127",
-      "score": 40.0
-    },
-    "d810699845ac99d41caaf02c4924704a": {
-      "title": "Director, Business Development - Enterprise DACH",
-      "company": "Supermicro",
-      "first_seen": "2026-11-14T13:17:45.687130",
-      "score": 40.0
-    },
-    "c84dcd31259054fba4c2a0a69392f9c1": {
-      "title": "Head of Clinical Operations \u2013 Germany & Associated Countries (m/f/d)",
-      "company": "GSK",
-      "first_seen": "2026-11-14T13:17:45.687133",
-      "score": 40.0
-    },
-    "305f00c0eb83c93ac67fe8fe07e79b22": {
-      "title": "Digital Transformation Lead (Corporate Platforms & Global Business Systems) (m/f/d)",
-      "company": "Daiichi Sankyo Europe GmbH",
-      "first_seen": "2026-11-14T13:17:45.687135",
-      "score": 40.0
-    },
-    "e2c7b03e2cf7e2a0db1d859d5c5bd7f2": {
-      "title": "Head of AI Architecture for DDIT R&D (all genders)",
-      "company": "Merck Healthcare",
-      "first_seen": "2026-11-14T13:17:45.687138",
-      "score": 40.0
-    },
-    "2604c4773b647d2f194c20c6994faa36": {
-      "title": "Associate Director Safety Operations",
-      "company": "BioNTech SE",
-      "first_seen": "2026-11-14T13:17:45.687141",
-      "score": 55.0
-    },
-    "cd4d263fca780e53ec7587cc8e4035b6": {
-      "title": "Head of Revenue - Germany",
-      "company": "Electra",
-      "first_seen": "2026-11-14T13:17:45.687143",
-      "score": 40.0
-    },
-    "ff29bd3906e6150448a7f83d56faf593": {
-      "title": "Senior Manager Market Access Germany (m/w/d)",
-      "company": "Merz Therapeutics",
-      "first_seen": "2026-11-14T13:17:45.687145",
-      "score": 45.0
-    },
-    "8826ad2a9d68d5858db12cec83bc98a4": {
-      "title": "Regionalleiter (m/w/d) Migr\u00e4ne/Innovative Medicine - Region S\u00fcd/Bayern",
-      "company": "Teva Pharmaceuticals",
-      "first_seen": "2026-11-14T13:17:45.687148",
-      "score": 45.0
-    },
-    "6098b2f608877e8cf2798ab901d54348": {
-      "title": "Head of R&D and Innovation (m/f/d)",
-      "company": "GE Vernova",
-      "first_seen": "2026-11-14T13:17:45.687151",
-      "score": 40.0
-    },
-    "8abc05c9094df5185b202ad6b6875c42": {
-      "title": "Head of Department (m/f/d) Digitalization, Industrial AI & Software R&D",
-      "company": "ABB",
-      "first_seen": "2026-11-14T13:17:45.687153",
-      "score": 50.0
-    },
-    "ba1e8317d75702332ebfbf9049558251": {
-      "title": "Head of Product & Innovation (All Genders)",
-      "company": "ahead\u00ae",
-      "first_seen": "2026-11-14T13:17:45.687156",
-      "score": 60.0
-    },
-    "0f1b58cd22b6eeb4b957ff1c0ec754db": {
-      "title": "Head of Regulatory Affairs & ComplianceRemote / Europe",
-      "company": "Infermedica",
-      "first_seen": "2026-11-14T13:17:45.687173",
-      "score": 50.0
-    },
-    "3cdacdf06b630e59e1cf89af8717901a": {
-      "title": "Find jobs",
-      "company": "Philips Health Innovation",
-      "first_seen": "2026-11-14T13:17:45.687176",
-      "score": 40.0
-    },
-    "2f69dea773ee1adadb1bba01328e7bbe": {
-      "title": "Learn more about life at Philips",
-      "company": "Philips Health Innovation",
-      "first_seen": "2026-11-14T13:17:45.687178",
-      "score": 40.0
-    },
-    "047afe78e5855a43c4c0fc7996361fd7": {
-      "title": "Learn more about our culture",
-      "company": "Philips Health Innovation",
-      "first_seen": "2026-11-14T13:17:45.687181",
-      "score": 40.0
-    },
-    "0000a0861ab3b3aa4fc7488773099afa": {
-      "title": "Join our talent community",
-      "company": "Philips Health Innovation",
-      "first_seen": "2026-11-14T13:17:45.687183",
-      "score": 40.0
-    },
-    "26036b655d960ae395e65441c3efec96": {
-      "title": "Learn more",
-      "company": "Philips Health Innovation",
-      "first_seen": "2026-11-14T13:17:45.687186",
-      "score": 40.0
-    },
     "7a65762a65f268ca982d15d6a11995e9": {
       "title": "Director Strategy & Transformation (mensch)",
       "company": "Omnicom Media Germany",
@@ -1931,11 +1799,107 @@
       "company": "Endress+Hauser Group",
       "first_seen": "2026-12-13T21:11:02.182013",
       "score": 40.0
+    },
+    "8569100522762b2eb35a15cb4868a1fe": {
+      "title": "Associate Director ServiceNow Core Platform",
+      "company": "BioNTech SE",
+      "first_seen": "2026-12-15T01:08:52.681033",
+      "score": 55.0
+    },
+    "2edea7f25b68e54f10e98004d16be1ac": {
+      "title": "Associate Director Computational Biology, Cardio-Renal-Metabolic diseases",
+      "company": "Boehringer Ingelheim",
+      "first_seen": "2026-12-15T01:08:52.681044",
+      "score": 70.0
+    },
+    "cd761c20ea85de113a06097f0fccefae": {
+      "title": "Director Clinical Data Management & Biostatistics",
+      "company": "VERTANICAL",
+      "first_seen": "2026-12-15T01:08:52.681046",
+      "score": 40.0
+    },
+    "bb1395d529e6fc5094e564247f80bb7d": {
+      "title": "Head of Sales Life Sciences",
+      "company": "Dynamic42 GmbH",
+      "first_seen": "2026-12-15T01:08:52.681048",
+      "score": 40.0
+    },
+    "4c3acf0ba756cabe5950bfabf1687694": {
+      "title": "Head of Go-To-Market Management Neuromobility (d/f/m)",
+      "company": "Ottobock",
+      "first_seen": "2026-12-15T01:08:52.681050",
+      "score": 40.0
+    },
+    "93e0a739df7d877e2524e0bf62e681ea": {
+      "title": "Sales Leader CT DACH (MSSL & MCAL)",
+      "company": "Philips",
+      "first_seen": "2026-12-15T01:08:52.681051",
+      "score": 50.0
+    },
+    "b3679ff575445eab2c3ec73c967bddae": {
+      "title": "Senior Director, Strategic & Market Access - Germany",
+      "company": "Kintiga",
+      "first_seen": "2026-12-15T01:08:52.681053",
+      "score": 40.0
+    },
+    "aa8f214478ac27ee99495532b8030635": {
+      "title": "Head of Thera Innovation - Animal Health Research",
+      "company": "Boehringer Ingelheim",
+      "first_seen": "2026-12-15T01:08:52.681054",
+      "score": 55.0
+    },
+    "6567768f8717f1d051f9da120f916850": {
+      "title": "Head of Strategic Projects and Initiatives (m/f/d)",
+      "company": "Siemens Healthineers",
+      "first_seen": "2026-12-15T01:08:52.681057",
+      "score": 50.0
+    },
+    "0f1b58cd22b6eeb4b957ff1c0ec754db": {
+      "title": "Head of Regulatory Affairs & ComplianceRemote / Europe",
+      "company": "Infermedica",
+      "first_seen": "2026-12-15T01:08:52.681062",
+      "score": 50.0
+    },
+    "72eb845e983ea83d87ddf130802bf93e": {
+      "title": "Various locationsDirector Biopharma Manufacturing Network & Capacity Planning (m/f/d)",
+      "company": "Fresenius Digital Health",
+      "first_seen": "2026-12-15T01:08:52.681064",
+      "score": 40.0
+    },
+    "3cdacdf06b630e59e1cf89af8717901a": {
+      "title": "Find jobs",
+      "company": "Philips Health Innovation",
+      "first_seen": "2026-12-15T01:08:52.681066",
+      "score": 40.0
+    },
+    "2f69dea773ee1adadb1bba01328e7bbe": {
+      "title": "Learn more about life at Philips",
+      "company": "Philips Health Innovation",
+      "first_seen": "2026-12-15T01:08:52.681069",
+      "score": 40.0
+    },
+    "047afe78e5855a43c4c0fc7996361fd7": {
+      "title": "Learn more about our culture",
+      "company": "Philips Health Innovation",
+      "first_seen": "2026-12-15T01:08:52.681072",
+      "score": 40.0
+    },
+    "0000a0861ab3b3aa4fc7488773099afa": {
+      "title": "Join our talent community",
+      "company": "Philips Health Innovation",
+      "first_seen": "2026-12-15T01:08:52.681074",
+      "score": 40.0
+    },
+    "26036b655d960ae395e65441c3efec96": {
+      "title": "Learn more",
+      "company": "Philips Health Innovation",
+      "first_seen": "2026-12-15T01:08:52.681077",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-13T21:11:02.182019",
+  "last_run": "2026-12-15T01:08:52.681084",
   "stats": {
-    "total_seen": 322,
-    "total_reported": 2326
+    "total_seen": 316,
+    "total_reported": 2342
   }
 }
