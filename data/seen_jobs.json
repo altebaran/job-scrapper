@@ -1,65 +1,5 @@
 {
   "seen": {
-    "7a65762a65f268ca982d15d6a11995e9": {
-      "title": "Director Strategy & Transformation (mensch)",
-      "company": "Omnicom Media Germany",
-      "first_seen": "2026-11-15T13:45:50.358101",
-      "score": 40.0
-    },
-    "17b0b1a45cde2819c3a23bfc3f4af56c": {
-      "title": "Healthcare Ecosystem Management Lead (all genders) (Vollzeit / unbefristet)",
-      "company": "AbbVie",
-      "first_seen": "2026-11-15T13:45:50.358110",
-      "score": 40.0
-    },
-    "5943da02ac524877f58c458394b130cd": {
-      "title": "Business Development Director, Integrated Solutions",
-      "company": "Repligen Corporation",
-      "first_seen": "2026-11-15T13:45:50.358112",
-      "score": 40.0
-    },
-    "bf0a9d34abd8f47486423622e9a3dced": {
-      "title": "Business Development Director (m/w/d) - excel as entrepreneur through strategy, sales, and AI",
-      "company": "Vicoland",
-      "first_seen": "2026-11-15T13:45:50.358114",
-      "score": 45.0
-    },
-    "a39c1caf1178fe6091b3f456d98d9ed2": {
-      "title": "Principal Venture Development Manager:in (w/m/d)",
-      "company": "Enpal",
-      "first_seen": "2026-11-15T13:45:50.358115",
-      "score": 40.0
-    },
-    "b0b5bb3951c57fd9394c73f5a44e034f": {
-      "title": "Associate Director, Europe Business Analytics & Insights",
-      "company": "Corcept Therapeutics",
-      "first_seen": "2026-11-15T13:45:50.358117",
-      "score": 60.0
-    },
-    "ab7983b76e736b9350ce1f87619ec8f6": {
-      "title": "Regional Clinical Manager (m/w/d) Deutschland West (Hannover, Bad Oeynhausen, Bremen, Osnabr\u00fcck)",
-      "company": "Johnson & Johnson MedTech",
-      "first_seen": "2026-11-15T13:45:50.358118",
-      "score": 45.0
-    },
-    "3b99eafade887b909686703b534b6580": {
-      "title": "Head of Department (m/f/d) Digitalization, Industrial AI & Software R&D",
-      "company": "ABB",
-      "first_seen": "2026-11-15T13:45:50.358119",
-      "score": 50.0
-    },
-    "61d585eae2450931b33ccc07b7b5a3e4": {
-      "title": "Leiter Business Development (m/w/d) - Produktentwicklung Bordnetz & Intelligente Sicherungen",
-      "company": "FEP Fahrzeugelektrik Pirna GmbH & Co. KG",
-      "first_seen": "2026-11-15T13:45:50.358121",
-      "score": 40.0
-    },
-    "72109f7f4ea27f89ab490b0916f62a6f": {
-      "title": "(Senior) Principal Innovation Management (f/m/d)",
-      "company": "NXP Semiconductors",
-      "first_seen": "2026-11-15T13:45:50.358122",
-      "score": 40.0
-    },
     "870e7a9a84f0c0b6b347691f75163e51": {
       "title": "Head of Operations",
       "company": "Cloover",
@@ -1895,11 +1835,47 @@
       "company": "Philips Health Innovation",
       "first_seen": "2026-12-15T01:08:52.681077",
       "score": 40.0
+    },
+    "4b5e42e314235642a05d666110ea84fb": {
+      "title": "Head of Product & Commercial Unit (PCU) Healthcare Data & Public Health (m/w/d)",
+      "company": "CompuGroup Medical SE & Co. KGaA",
+      "first_seen": "2026-12-16T02:06:50.986327",
+      "score": 65.0
+    },
+    "d09d17b5f60880bda23a17c2d5de2a43": {
+      "title": "Senior Manager Clinical R&D & AI (all genders)",
+      "company": "Accenture DACH",
+      "first_seen": "2026-12-16T02:06:50.986342",
+      "score": 40.0
+    },
+    "1882afb2781e78be8c7fa1e886178e61": {
+      "title": "Chief of Staff",
+      "company": "NOVAFON - Elektromedizinische Ger\u00e4te GmbH",
+      "first_seen": "2026-12-16T02:06:50.986345",
+      "score": 55.0
+    },
+    "406e4800250451841d49bd873edb2b12": {
+      "title": "Country Manager DE (m/w/d)",
+      "company": "One100",
+      "first_seen": "2026-12-16T02:06:50.986346",
+      "score": 55.0
+    },
+    "20691dc1300e136b0a2e38f4657cbbfb": {
+      "title": "National Sales Lead Pharmacy (m/w/d)",
+      "company": "Dexcom Deutschland GmbH",
+      "first_seen": "2026-12-16T02:06:50.986348",
+      "score": 40.0
+    },
+    "ff11f88616cc0e48dc4e3160575323ea": {
+      "title": "Director Operations (m/w/d) Bauberatung",
+      "company": "encoviva",
+      "first_seen": "2026-12-16T02:06:50.986350",
+      "score": 50.0
     }
   },
-  "last_run": "2026-12-15T01:08:52.681084",
+  "last_run": "2026-12-16T02:06:50.986355",
   "stats": {
-    "total_seen": 316,
-    "total_reported": 2342
+    "total_seen": 312,
+    "total_reported": 2348
   }
 }
