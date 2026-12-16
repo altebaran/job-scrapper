@@ -4,42 +4,42 @@
 
 ---
 
-### 1. 🟡 Head of Product & Commercial Unit (PCU) Healthcare Data & Public Health (m/w/d)
-**CompuGroup Medical SE & Co. KGaA** · 📍 Coblenz, Rhineland-Palatinate, Germany · Score: 65/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-product-commercial-unit-pcu-healthcare-data-public-health-m-w-d-at-compugroup-medical-se-co-kgaa-4501801457)
-  - Title match: 'head of product'
-  - Keywords (2): healthcare, commercial
-  - Location: 'germany'
-
-### 2. 🟡 Chief of Staff
-**NOVAFON - Elektromedizinische Geräte GmbH** · 📍 Weinstadt, Baden-Württemberg, Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/chief-of-staff-at-novafon-elektromedizinische-ger%C3%A4te-gmbh-4502628350)
+### 1. 🟡 Chief of Staff / Referent der Geschäftsführung (m/w/d)
+**MELAG Medizintechnik** · 📍 Berlin, Berlin, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/chief-of-staff-referent-der-gesch%C3%A4ftsf%C3%BChrung-m-w-d-at-melag-medizintechnik-4501163537)
   - Title match: 'chief of staff'
   - Location: 'germany'
 
-### 3. 🟡 Country Manager DE (m/w/d)
-**One100** · 📍 Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/country-manager-de-m-w-d-at-one100-4500754206)
-  - Title match: 'country manager'
+### 2. 🟡 General Manager, Medinova GmbH
+**DKSH** · 📍 Hamburg, Hamburg, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/general-manager-medinova-gmbh-at-dksh-4484654544)
+  - Title match: 'general manager'
   - Location: 'germany'
 
-### 4. 🟡 Director Operations (m/w/d) Bauberatung
-**encoviva** · 📍 Munich, Bavaria, Germany · Score: 50/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-operations-m-w-d-bauberatung-at-encoviva-4501485438)
-  - Seniority match: 'director'
-  - Location: 'germany'
-  - Target company: Oviva
-
-### 5. ⚪ Senior Manager Clinical R&D & AI (all genders)
-**Accenture DACH** · 📍 Kronberg, Hesse, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/senior-manager-clinical-r-d-ai-all-genders-at-accenture-dach-4501807660)
+### 3. ⚪ Senior Manager Digital Strategy & Transformation (m/w/d)
+**Simon-Kucher** · 📍 Bonn, North Rhine-Westphalia, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/senior-manager-digital-strategy-transformation-m-w-d-at-simon-kucher-4501187764)
   - Seniority match: 'senior manager'
-  - Keywords (1): clinical
+  - Keywords (1): strategy
   - Location: 'germany'
 
-### 6. ⚪ National Sales Lead Pharmacy (m/w/d)
-**Dexcom Deutschland GmbH** · 📍 Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/national-sales-lead-pharmacy-m-w-d-at-dexcom-deutschland-gmbh-4486401426)
-  - Seniority match: 'lead'
+### 4. ⚪ Director Food & Pharma Instruments – Testo Saveris GmbH (f/m/x)
+**Testo** · 📍 Titisee-Neustadt, Baden-Württemberg, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-food-pharma-instruments-%E2%80%93-testo-saveris-gmbh-f-m-x-at-testo-4503034569)
+  - Seniority match: 'director'
   - Keywords (1): pharma
+  - Location: 'germany'
+
+### 5. ⚪ Director Food & Pharma Instruments – Testo Saveris GmbH (m/w/d)
+**Testo** · 📍 Titisee-Neustadt, Baden-Württemberg, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-food-pharma-instruments-%E2%80%93-testo-saveris-gmbh-m-w-d-at-testo-4503035580)
+  - Seniority match: 'director'
+  - Keywords (1): pharma
+  - Location: 'germany'
+
+### 6. ⚪ Business Development EVP
+**The Citco Group Limited** · 📍 Frankfurt am Main, Hesse, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/business-development-evp-at-the-citco-group-limited-4501169342)
+  - Seniority match: 'vp'
+  - Keywords (1): business development
   - Location: 'germany'

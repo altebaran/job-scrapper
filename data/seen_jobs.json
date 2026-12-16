@@ -1,17 +1,5 @@
 {
   "seen": {
-    "870e7a9a84f0c0b6b347691f75163e51": {
-      "title": "Head of Operations",
-      "company": "Cloover",
-      "first_seen": "2026-11-16T15:22:12.412270",
-      "score": 55.0
-    },
-    "153a7284c4c083bf016e6b8e9992c8bf": {
-      "title": "Leiter Innovation und Technologie (m/w/d)",
-      "company": "Kurtz Ersa",
-      "first_seen": "2026-11-16T15:22:12.412282",
-      "score": 40.0
-    },
     "fdba9bb28eb924aa7c2c6d7628a65bfe": {
       "title": "Head of Product Management & Workflow Management REF (m/f/x)",
       "company": "ZEISS Group",
@@ -1871,11 +1859,47 @@
       "company": "encoviva",
       "first_seen": "2026-12-16T02:06:50.986350",
       "score": 50.0
+    },
+    "42620750b7a4d223845de2bb747edb31": {
+      "title": "Chief of Staff / Referent der Gesch\u00e4ftsf\u00fchrung (m/w/d)",
+      "company": "MELAG Medizintechnik",
+      "first_seen": "2026-12-16T16:58:06.706800",
+      "score": 55.0
+    },
+    "7f66a6bac7b0b7c836c94c9b9a6d3a44": {
+      "title": "Senior Manager Digital Strategy & Transformation (m/w/d)",
+      "company": "Simon-Kucher",
+      "first_seen": "2026-12-16T16:58:06.706810",
+      "score": 40.0
+    },
+    "1f01c8be04e39e4635b3c6e312fbef3d": {
+      "title": "Director Food & Pharma Instruments \u2013 Testo Saveris GmbH (f/m/x)",
+      "company": "Testo",
+      "first_seen": "2026-12-16T16:58:06.706813",
+      "score": 40.0
+    },
+    "1853518d5a8b2dadd81b4b49d08292ae": {
+      "title": "Director Food & Pharma Instruments \u2013 Testo Saveris GmbH (m/w/d)",
+      "company": "Testo",
+      "first_seen": "2026-12-16T16:58:06.706814",
+      "score": 40.0
+    },
+    "7922a6ecf5eeabd7719cb57904b3f76c": {
+      "title": "General Manager, Medinova GmbH",
+      "company": "DKSH",
+      "first_seen": "2026-12-16T16:58:06.706816",
+      "score": 55.0
+    },
+    "78babe1d48c542a26036b7eebdf01270": {
+      "title": "Business Development EVP",
+      "company": "The Citco Group Limited",
+      "first_seen": "2026-12-16T16:58:06.706817",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-16T02:06:50.986355",
+  "last_run": "2026-12-16T16:58:06.706822",
   "stats": {
-    "total_seen": 312,
-    "total_reported": 2348
+    "total_seen": 316,
+    "total_reported": 2354
   }
 }
