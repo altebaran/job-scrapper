@@ -1895,11 +1895,53 @@
       "company": "The Citco Group Limited",
       "first_seen": "2026-12-16T16:58:06.706817",
       "score": 40.0
+    },
+    "c81097994af25b326869973fca06e085": {
+      "title": "Head of Finance Business Planning & Controlling \u2013 Digital & Automation (w/m/d)",
+      "company": "Siemens Healthineers",
+      "first_seen": "2026-12-17T12:43:41.004290",
+      "score": 50.0
+    },
+    "4bc6313b8c5dd8193270ed6da6b2f769": {
+      "title": "Head of Global Clinical Marketing for Image Guided Surgery and Robotics (f/m/d)",
+      "company": "Siemens Healthineers",
+      "first_seen": "2026-12-17T12:43:41.004301",
+      "score": 55.0
+    },
+    "579bad78db0db3e7c5a9814c505ef5a6": {
+      "title": "Dulcolax Global Innovation Lead",
+      "company": "Opella",
+      "first_seen": "2026-12-17T12:43:41.004303",
+      "score": 40.0
+    },
+    "22fb35fa2eb13e3cbce6ea86eebd0daa": {
+      "title": "Director Business Development (m/f/d) - Axolabs (CRO)",
+      "company": "Axolabs",
+      "first_seen": "2026-12-17T12:43:41.004304",
+      "score": 40.0
+    },
+    "38e22b0c336627418e52088fa9573e7d": {
+      "title": "Director Sales Medizintechnik Europe North (m/w/d)",
+      "company": "Dornier MedTech",
+      "first_seen": "2026-12-17T12:43:41.004305",
+      "score": 40.0
+    },
+    "646a6bc163704fc407b22ae3095aca23": {
+      "title": "Head of Sales & Brand Partnerships (All Genders)",
+      "company": "Prematch",
+      "first_seen": "2026-12-17T12:43:41.004306",
+      "score": 40.0
+    },
+    "a78fe07efbd50ee8ea263938c0732032": {
+      "title": "Director of Partnerships",
+      "company": "deskbird",
+      "first_seen": "2026-12-17T12:43:41.004307",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-16T16:58:06.706822",
+  "last_run": "2026-12-17T12:43:41.004311",
   "stats": {
-    "total_seen": 316,
-    "total_reported": 2354
+    "total_seen": 323,
+    "total_reported": 2361
   }
 }
