@@ -1,101 +1,5 @@
 {
   "seen": {
-    "fdba9bb28eb924aa7c2c6d7628a65bfe": {
-      "title": "Head of Product Management & Workflow Management REF (m/f/x)",
-      "company": "ZEISS Group",
-      "first_seen": "2026-11-17T15:47:58.252035",
-      "score": 60.0
-    },
-    "b1a0b15b85065e87383abd215f32d0d8": {
-      "title": "Director Product Management (gn) - Technology Platforms",
-      "company": "ageneo Life Science Experts (Interim Solutions) GmbH",
-      "first_seen": "2026-11-17T15:47:58.252047",
-      "score": 40.0
-    },
-    "088f71a67754813299415c8de3c60fe1": {
-      "title": "Chief Commercial Officer",
-      "company": "SciPro",
-      "first_seen": "2026-11-17T15:47:58.252049",
-      "score": 40.0
-    },
-    "720d3dfaa356668afa252e0a8a59ec4c": {
-      "title": "Vice President Product Management (m/f/d)",
-      "company": "KARL STORZ",
-      "first_seen": "2026-11-17T15:47:58.252051",
-      "score": 40.0
-    },
-    "bce520d3427b85c7cb09d622d6d7c7d3": {
-      "title": "Growth Lead, Germany",
-      "company": "Voy",
-      "first_seen": "2026-11-17T15:47:58.252052",
-      "score": 40.0
-    },
-    "05d094d5c87e7ce89afd2df2980e0f09": {
-      "title": "Director Business Development & M&A",
-      "company": "FUTRUE",
-      "first_seen": "2026-11-17T15:47:58.252053",
-      "score": 40.0
-    },
-    "9548ed296514a3c0e21394ea3cb10dc9": {
-      "title": "Head of Strategic Partnerships",
-      "company": "Stealth AI Labs",
-      "first_seen": "2026-11-17T15:47:58.252054",
-      "score": 40.0
-    },
-    "2d741918e79b5b7c0e5d34557ecb9be4": {
-      "title": "Hospital Affairs Director, Germany",
-      "company": "Rhythm Pharmaceuticals Inc.",
-      "first_seen": "2026-11-17T15:47:58.252056",
-      "score": 45.0
-    },
-    "1280af1993dae8ec0cb6469cc43a2a7c": {
-      "title": "Team Lead/Director Clinical Operations",
-      "company": "VERTANICAL",
-      "first_seen": "2026-11-17T15:47:58.252057",
-      "score": 40.0
-    },
-    "cc29556fea9c634a42bf3df58bc09a69": {
-      "title": "Associate Director, Pharmacometrics",
-      "company": "Certara",
-      "first_seen": "2026-11-17T15:47:58.252058",
-      "score": 60.0
-    },
-    "ecc227815c3cc9b63b05d5dd86f03cea": {
-      "title": "Senior Director, Pharmacometrics",
-      "company": "Certara",
-      "first_seen": "2026-11-17T15:47:58.252060",
-      "score": 40.0
-    },
-    "49e0428fa0b6b186c2d85fa9704ac9c3": {
-      "title": "Senior Strategy & Operations Manager",
-      "company": "Boehringer Ingelheim",
-      "first_seen": "2026-11-17T15:47:58.252061",
-      "score": 40.0
-    },
-    "10bf036bbe760018ff6a13fbb64dc564": {
-      "title": "Head of Commercial (w/m/d) DACH",
-      "company": "DLL",
-      "first_seen": "2026-11-17T15:47:58.252062",
-      "score": 60.0
-    },
-    "b45f43d3d7b252044f18ae84ffb38d6e": {
-      "title": "Executive Director, Early Specialty Medicine Global Clinical Lead (m/f/d)",
-      "company": "Daiichi Sankyo Europe GmbH",
-      "first_seen": "2026-11-17T15:47:58.252064",
-      "score": 40.0
-    },
-    "24e1a34bf0f7312b54b8331c13317ad6": {
-      "title": "Clinical Development Lead",
-      "company": "Boehringer Ingelheim",
-      "first_seen": "2026-11-17T15:47:58.252065",
-      "score": 55.0
-    },
-    "1da1515e1cbf37721c0f6dd72390d537": {
-      "title": "CMC Portfolio Lead (m/f/d)",
-      "company": "Bayer",
-      "first_seen": "2026-11-17T15:47:58.252066",
-      "score": 50.0
-    },
     "0c4b13628bb058902b9d590ae5f5121b": {
       "title": "Director Tech Strategy & GenAI \u2013 Healthcare & Life Sciences (m/f/d)",
       "company": "Simon-Kucher",
@@ -1937,11 +1841,95 @@
       "company": "deskbird",
       "first_seen": "2026-12-17T12:43:41.004307",
       "score": 40.0
+    },
+    "0804f38fdfb98a37d7c83b94a7d92623": {
+      "title": "Head of Operations NRW (m/f/d)",
+      "company": "Buena",
+      "first_seen": "2026-12-18T12:20:06.001634",
+      "score": 55.0
+    },
+    "421d96168b6b4951d2f94fa04c14759e": {
+      "title": "General Manager NRW (m/f/d)",
+      "company": "Buena",
+      "first_seen": "2026-12-18T12:20:06.001644",
+      "score": 55.0
+    },
+    "bd4ffa6c1a37b21e2a1d5d6a3bed7721": {
+      "title": "Interim Associate Director IT Governance (m/f/d)",
+      "company": "Redcare Pharmacy",
+      "first_seen": "2026-12-18T12:20:06.001646",
+      "score": 60.0
+    },
+    "fea1db6c0a1ad8e20c7d2f8a040fe10d": {
+      "title": "Associate Director IT Governance (m/f/d)",
+      "company": "Redcare Pharmacy",
+      "first_seen": "2026-12-18T12:20:06.001647",
+      "score": 60.0
+    },
+    "bf7cc7ec9edc431166b42bec050e5572": {
+      "title": "Associate Director ERP Integration & Solution Architecture - Finance",
+      "company": "BioNTech SE",
+      "first_seen": "2026-12-18T12:20:06.001649",
+      "score": 55.0
+    },
+    "cff367de4fbd47b2ff770c75044c78ef": {
+      "title": "Director Product Management & Marketing - Platform Technologies",
+      "company": "Brainlab",
+      "first_seen": "2026-12-18T12:20:06.001650",
+      "score": 40.0
+    },
+    "f2b74006239d438b9ddb637555e029f5": {
+      "title": "Global Head of Sales & Business Development (m/f/d) \u2013 Medical",
+      "company": "Ushio Industry & Entertainment",
+      "first_seen": "2026-12-18T12:20:06.001652",
+      "score": 40.0
+    },
+    "34de102b75dd33bead53a2a67d9f14dd": {
+      "title": "Head of Sales & Business Development \u2013 Supply Chain Management (m/w/d)",
+      "company": "UNITY Operations AG",
+      "first_seen": "2026-12-18T12:20:06.001653",
+      "score": 40.0
+    },
+    "6e8441521e1db580d7a5ee9acde7e946": {
+      "title": "Head of Sales & Business Development \u2013 Supply Chain Management (m/w/d)",
+      "company": "UNITY Operations AG",
+      "first_seen": "2026-12-18T12:20:06.001658",
+      "score": 40.0
+    },
+    "908336f5015f76573d186495be631543": {
+      "title": "Teamleiter Business Development (m/w/d)",
+      "company": "Oxford Global Resources",
+      "first_seen": "2026-12-18T12:20:06.001660",
+      "score": 40.0
+    },
+    "e78b11b3c3555ea869e765992df8ec11": {
+      "title": "Head of Helmholtz Health Venture (m/f/d)",
+      "company": "Max Delbr\u00fcck Center",
+      "first_seen": "2026-12-18T12:20:06.001662",
+      "score": 40.0
+    },
+    "8c23641557524f2d5434fb8b1efe6765": {
+      "title": "Head of Innovation Transformation of Industry (f/m/d)",
+      "company": "Omterra",
+      "first_seen": "2026-12-18T12:20:06.001664",
+      "score": 60.0
+    },
+    "20d69860fe635576a0c981d9f8ec6e0a": {
+      "title": "Head of Innovation Transformation of Industry (f/m/d)",
+      "company": "Omterra",
+      "first_seen": "2026-12-18T12:20:06.001666",
+      "score": 60.0
+    },
+    "9b56ffa6df0fccb1f2f51fcca34170b0": {
+      "title": "Leiter:in Forschung und Innovation (w/m/d)",
+      "company": "Berliner Wasserbetriebe",
+      "first_seen": "2026-12-18T12:20:06.001668",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-17T12:43:41.004311",
+  "last_run": "2026-12-18T12:20:06.001674",
   "stats": {
-    "total_seen": 323,
-    "total_reported": 2361
+    "total_seen": 321,
+    "total_reported": 2375
   }
 }
