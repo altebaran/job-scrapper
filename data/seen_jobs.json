@@ -1,77 +1,5 @@
 {
   "seen": {
-    "0c4b13628bb058902b9d590ae5f5121b": {
-      "title": "Director Tech Strategy & GenAI \u2013 Healthcare & Life Sciences (m/f/d)",
-      "company": "Simon-Kucher",
-      "first_seen": "2026-11-18T15:28:14.007655",
-      "score": 50.0
-    },
-    "e2bf4e1cb630079155f116ca9551ffde": {
-      "title": "Head of Transformation & Project Management Office",
-      "company": "Karo Healthcare",
-      "first_seen": "2026-11-18T15:28:14.007666",
-      "score": 40.0
-    },
-    "4faafc32c3490b9e07c1ec6a60e9b42c": {
-      "title": "(Senior) Principal (m/w/d) \u2013 Analytics & Consulting, Pharma / Life Sciences",
-      "company": "IQVIA",
-      "first_seen": "2026-11-18T15:28:14.007668",
-      "score": 45.0
-    },
-    "9887fbf6e9995d66ed47a06a3ebab989": {
-      "title": "(Senior) Principal (m/w/d) \u2013 Analytics & Consulting, Pharma / Life Sciences",
-      "company": "IQVIA",
-      "first_seen": "2026-11-18T15:28:14.007669",
-      "score": 45.0
-    },
-    "8dc4d7996168fcf1b7688560a29c6688": {
-      "title": "AI Operations / Chief of Staff",
-      "company": "Bioptimus",
-      "first_seen": "2026-11-18T15:28:14.007670",
-      "score": 55.0
-    },
-    "67ea714801b46babbb06a82b78946473": {
-      "title": "Director Business Development & Strategic Growth (m/w/d)",
-      "company": "Lucera",
-      "first_seen": "2026-11-18T15:28:14.007671",
-      "score": 45.0
-    },
-    "0300097b8cbbab8a55c10d861c61fc5e": {
-      "title": "Director Commercial Execution Germany - Digital Health (Silent Cloud)",
-      "company": "Sonova Group",
-      "first_seen": "2026-11-18T15:28:14.007672",
-      "score": 45.0
-    },
-    "74abad7b7203690f7f67f5f28a93d68a": {
-      "title": "Business Development Director \u2013 Supply Chain Center of Excellence (CoE)",
-      "company": "Cognite",
-      "first_seen": "2026-11-18T15:28:14.007673",
-      "score": 40.0
-    },
-    "f3e8f2b2f6944928acd3c0cc707af7a8": {
-      "title": "General Manager NRW (m/w/d)",
-      "company": "Buena",
-      "first_seen": "2026-11-18T15:28:14.007673",
-      "score": 55.0
-    },
-    "d494c676aaf2cf38d963230f44ba21ff": {
-      "title": "Associate Director ERP Integration & Solution Architecture - SCM",
-      "company": "BioNTech SE",
-      "first_seen": "2026-11-18T15:28:14.007674",
-      "score": 55.0
-    },
-    "970b58ec9b14f3cd544085c5ae9f9567": {
-      "title": "Brand & Portfolio Marketing Lead Healthcare - DACH (m/w/d)",
-      "company": "Dexcom Deutschland GmbH",
-      "first_seen": "2026-11-18T15:28:14.007675",
-      "score": 40.0
-    },
-    "cc2fa249e4c160dd34282f53c8403c61": {
-      "title": "Team Lead (m/w/d) Product Management & Innovation HPP",
-      "company": "R\u00f6chling Industrial",
-      "first_seen": "2026-11-18T15:28:14.007676",
-      "score": 45.0
-    },
     "d871c909db2e42819335c6e4e84338e2": {
       "title": "Director Tech Strategy & GenAI \u2013 Healthcare & Life Sciences (m/f/d)",
       "company": "Simon-Kucher",
@@ -1925,11 +1853,83 @@
       "company": "Berliner Wasserbetriebe",
       "first_seen": "2026-12-18T12:20:06.001668",
       "score": 40.0
+    },
+    "77e92e3dbc3b7c63c0f81b27069adffe": {
+      "title": "Strategy Director - OpenData",
+      "company": "Veeva Systems",
+      "first_seen": "2026-12-19T11:46:43.448229",
+      "score": 40.0
+    },
+    "7b8edd3ab65f511f5f14b226655b067b": {
+      "title": "VP Strategy & Value Creation (m/f/d)",
+      "company": "USU Solutions DACH",
+      "first_seen": "2026-12-19T11:46:43.448243",
+      "score": 40.0
+    },
+    "760b87bff510c5a085869f5495f67f35": {
+      "title": "VP Customer Success Clinical (m/w/d)",
+      "company": "CompuGroup Medical SE & Co. KGaA",
+      "first_seen": "2026-12-19T11:46:43.448246",
+      "score": 40.0
+    },
+    "a0c9ebca889709f6391133dbc6bb207c": {
+      "title": "VP Sales & Business Development (m/w/d), 40 Std., hybrid",
+      "company": "AssistMe",
+      "first_seen": "2026-12-19T11:46:43.448247",
+      "score": 40.0
+    },
+    "c90f6cfc94aeeacea1b99e63d307a9e0": {
+      "title": "Chief Commercial Officer Co-Founder (f/m/d) role at startup PROTEVO BIO",
+      "company": "Tandem - Les Deeptech",
+      "first_seen": "2026-12-19T11:46:43.448249",
+      "score": 45.0
+    },
+    "0439a8ec702bc06a59263e55eb60afa3": {
+      "title": "COO (Chief Operating Officer) (f/m/d) role at startup HERAAEGIS",
+      "company": "Tandem - Les Deeptech",
+      "first_seen": "2026-12-19T11:46:43.448250",
+      "score": 40.0
+    },
+    "a9bdfd0d76ac7f1d80228e7f98ca246c": {
+      "title": "Head of Operations / Logistic (m/w/d)",
+      "company": "HAPEKO Deutschland",
+      "first_seen": "2026-12-19T11:46:43.448251",
+      "score": 55.0
+    },
+    "e78bcca82056f467ea8eddd5b82da662": {
+      "title": "Director, CNS Therapeutic Lead (Europe)",
+      "company": "Worldwide Clinical Trials",
+      "first_seen": "2026-12-19T11:46:43.448253",
+      "score": 45.0
+    },
+    "ccd0d80231cf65d8b7e2010e22df06b5": {
+      "title": "Director of Operations (W/M/D)",
+      "company": "Mycronic",
+      "first_seen": "2026-12-19T11:46:43.448254",
+      "score": 55.0
+    },
+    "84ae882b461626f1c678bc35c55abfb7": {
+      "title": "General Manager - Germany",
+      "company": "Freenow",
+      "first_seen": "2026-12-19T11:46:43.448255",
+      "score": 55.0
+    },
+    "17d1f40165de633578055885525cce51": {
+      "title": "Associate Director Statistical Programming",
+      "company": "BioNTech SE",
+      "first_seen": "2026-12-19T11:46:43.448256",
+      "score": 55.0
+    },
+    "0d039c9230181ace5e113518cbcad901": {
+      "title": "Head of Channel & Partnerships (all genders)",
+      "company": "revel8",
+      "first_seen": "2026-12-19T11:46:43.448257",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-18T12:20:06.001674",
+  "last_run": "2026-12-19T11:46:43.448263",
   "stats": {
     "total_seen": 321,
-    "total_reported": 2375
+    "total_reported": 2387
   }
 }
