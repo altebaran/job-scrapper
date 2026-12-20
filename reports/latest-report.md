@@ -1,85 +1,78 @@
-# 🎯 Daily Job Report — 2026-12-19
+# 🎯 Daily Job Report — 2026-12-20
 
-**12** new matches | **0** high relevance
+**11** new matches | **0** high relevance
 
 ---
 
-### 1. 🟡 Head of Operations / Logistic (m/w/d)
-**HAPEKO Deutschland** · 📍 Munich, Bavaria, Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-operations-logistic-m-w-d-at-hapeko-deutschland-4502576508)
-  - Title match: 'head of operations'
-  - Location: 'germany'
-
-### 2. 🟡 Director of Operations (W/M/D)
-**Mycronic** · 📍 Karlsruhe, Baden-Württemberg, Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-of-operations-w-m-d-at-mycronic-4502550091)
-  - Title match: 'director of operations'
-  - Location: 'germany'
-
-### 3. 🟡 General Manager - Germany
-**Freenow** · 📍 Berlin, Berlin, Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/general-manager-germany-at-freenow-4403980674)
-  - Title match: 'general manager'
-  - Location: 'germany'
-
-### 4. 🟡 Associate Director Statistical Programming
-**BioNTech SE** · 📍 Mainz, Rhineland-Palatinate, Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/associate-director-statistical-programming-at-biontech-se-4504119614)
-  - Title match: 'associate director'
-  - Location: 'germany'
-
-### 5. ⚪ Chief Commercial Officer Co-Founder (f/m/d) role at startup PROTEVO BIO
-**Tandem - Les Deeptech** · 📍 Planegg, Bavaria, Germany · Score: 45/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/chief-commercial-officer-co-founder-f-m-d-role-at-startup-protevo-bio-at-tandem-les-deeptech-4504112100)
-  - Seniority match: 'chief'
-  - Keywords (2): commercial, startup
-  - Location: 'germany'
-
-### 6. ⚪ Director, CNS Therapeutic Lead (Europe)
-**Worldwide Clinical Trials** · 📍 Germany · Score: 45/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-cns-therapeutic-lead-europe-at-worldwide-clinical-trials-4502973828)
-  - Seniority match: 'director'
-  - Keywords (2): clinical, therapeutic
-  - Location: 'germany'
-
-### 7. ⚪ Strategy Director - OpenData
-**Veeva Systems** · 📍 Frankfurt, Hesse, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/strategy-director-opendata-at-veeva-systems-4486969873)
-  - Seniority match: 'director'
-  - Keywords (1): strategy
-  - Location: 'germany'
-
-### 8. ⚪ VP Strategy & Value Creation (m/f/d)
-**USU Solutions DACH** · 📍 Stuttgart Region · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/vp-strategy-value-creation-m-f-d-at-usu-solutions-dach-4502524785)
-  - Seniority match: 'vp'
-  - Keywords (1): strategy
-  - Location: 'stuttgart'
-
-### 9. ⚪ VP Customer Success Clinical (m/w/d)
-**CompuGroup Medical SE & Co. KGaA** · 📍 Martinsried, Bavaria, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/vp-customer-success-clinical-m-w-d-at-compugroup-medical-se-co-kgaa-4502958315)
-  - Seniority match: 'vp'
-  - Keywords (1): clinical
-  - Location: 'germany'
-
-### 10. ⚪ VP Sales & Business Development (m/w/d), 40 Std., hybrid
-**AssistMe** · 📍 Berlin, Berlin, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/vp-sales-business-development-m-w-d-40-std-hybrid-at-assistme-4503304605)
-  - Seniority match: 'vp'
+### 1. 🟡 Chief of Staff - Business Development
+**ETERNO** · 📍 Frankfurt am Main, Hesse, Germany · Score: 60/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/chief-of-staff-business-development-at-eterno-4503603063)
+  - Title match: 'chief of staff'
   - Keywords (1): business development
   - Location: 'germany'
 
-### 11. ⚪ COO (Chief Operating Officer) (f/m/d) role at startup HERAAEGIS
-**Tandem - Les Deeptech** · 📍 Cologne, North Rhine-Westphalia, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/coo-chief-operating-officer-f-m-d-role-at-startup-heraaegis-at-tandem-les-deeptech-4504107298)
-  - Seniority match: 'chief'
-  - Keywords (1): startup
+### 2. 🟡 Chief of Staff - Operations
+**ETERNO** · 📍 Frankfurt am Main, Hesse, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/chief-of-staff-operations-at-eterno-4503395438)
+  - Title match: 'chief of staff'
   - Location: 'germany'
 
-### 12. ⚪ Head of Channel & Partnerships (all genders)
-**revel8** · 📍 Munich, Bavaria, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-channel-partnerships-all-genders-at-revel8-4471607964)
-  - Seniority match: 'head of'
-  - Keywords (1): partnerships
+### 3. 🟡 General Manager - Germany
+**Freenow** · 📍 Hamburg, Hamburg, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/general-manager-germany-at-freenow-4502372477)
+  - Title match: 'general manager'
+  - Location: 'germany'
+
+### 4. 🟡 Head of Operations (m/w/d)
+**ASSA ABLOY Group** · 📍 Dieburg, Hesse, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-operations-m-w-d-at-assa-abloy-group-4477371796)
+  - Title match: 'head of operations'
+  - Location: 'germany'
+
+### 5. 🟡 General Manager, DACH
+**Notion** · 📍 Munich, Bavaria, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/general-manager-dach-at-notion-4457019210)
+  - Title match: 'general manager'
+  - Location: 'germany'
+
+### 6. ⚪ Director, Business Development – IQVIA Safety & Regulatory Clinical Services
+**IQVIA** · 📍 Frankfurt am Main, Hesse, Germany · Score: 45/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-business-development-%E2%80%93-iqvia-safety-regulatory-clinical-services-at-iqvia-4503358848)
+  - Seniority match: 'director'
+  - Keywords (2): clinical, business development
+  - Location: 'germany'
+
+### 7. ⚪ Senior Sales Director (Pharma Biotech Industry)
+**Thermo Fisher Scientific** · 📍 Germany · Score: 45/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/senior-sales-director-pharma-biotech-industry-at-thermo-fisher-scientific-4494227805)
+  - Seniority match: 'director'
+  - Keywords (2): biotech, pharma
+  - Location: 'germany'
+
+### 8. ⚪ Associate Business Development Director,  Patient and Site Centric Solutions
+**IQVIA** · 📍 Frankfurt am Main, Hesse, Germany · Score: 45/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/associate-business-development-director-patient-and-site-centric-solutions-at-iqvia-4503365559)
+  - Seniority match: 'director'
+  - Keywords (2): patient, business development
+  - Location: 'germany'
+
+### 9. ⚪ Director Consulting Services - Commercial & Public (m/w/d)
+**CGI** · 📍 Mannheim, Baden-Württemberg, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-consulting-services-commercial-public-m-w-d-at-cgi-4488112201)
+  - Seniority match: 'director'
+  - Keywords (1): commercial
+  - Location: 'germany'
+
+### 10. ⚪ Director Domain Architecture Go-to-Market
+**BioNTech SE** · 📍 Frankfurt Rhine-Main Metropolitan Area · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-domain-architecture-go-to-market-at-biontech-se-4495827838)
+  - Seniority match: 'director'
+  - Keywords (1): go-to-market
+  - Location: 'frankfurt'
+
+### 11. ⚪ Senior Manager, Life Sciences Consulting
+**Genioo** · 📍 Frankfurt, Hesse, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/senior-manager-life-sciences-consulting-at-genioo-4434668493)
+  - Seniority match: 'senior manager'
+  - Keywords (1): life sciences
   - Location: 'germany'
