@@ -1,137 +1,5 @@
 {
   "seen": {
-    "a3e471dd178ef39685979dc61f3fd888": {
-      "title": "Head of Digital, Pharmaceutical Technical Development - Pharma Technical Operations",
-      "company": "Genentech",
-      "first_seen": "2026-11-20T15:11:31.420473",
-      "score": 45.0
-    },
-    "766aca05b369bab2aa84ba54de96a8ce": {
-      "title": "Commercial Director (m/w/d) \u2013 Digital Health / DiGA",
-      "company": "Vivira Health Lab",
-      "first_seen": "2026-11-20T15:11:31.420487",
-      "score": 45.0
-    },
-    "888f606aaebf2be168adda1caa35cac2": {
-      "title": "Commercial Director (m/w/d) \u2013 Digital Health / DiGA",
-      "company": "Vivira Health Lab",
-      "first_seen": "2026-11-20T15:11:31.420489",
-      "score": 45.0
-    },
-    "a325a9ce99b2bab25e9718e08b461b47": {
-      "title": "Vice President Innovation, R&D (m/f/d)",
-      "company": "Budenheim",
-      "first_seen": "2026-11-20T15:11:31.420491",
-      "score": 40.0
-    },
-    "9f8e549b13536754b389d28c13fd20ef": {
-      "title": "Teamlead Product Management - Image to Report Host (w/m/d)",
-      "company": "Siemens Healthineers",
-      "first_seen": "2026-11-20T15:11:31.420492",
-      "score": 55.0
-    },
-    "54e381bc28332239a3edc23185cb0a00": {
-      "title": "Director, Business Development- Quality and Compliance",
-      "company": "ProPharma",
-      "first_seen": "2026-11-20T15:11:31.420493",
-      "score": 45.0
-    },
-    "dd12e59b6f00bb5fd51f64d51e2956a5": {
-      "title": "Director, elluminate Business Development",
-      "company": "Jobgether",
-      "first_seen": "2026-11-20T15:11:31.420495",
-      "score": 40.0
-    },
-    "e9468cff60c0287881d25f893fa5ddc8": {
-      "title": "Director Business Development - Biopharma (m/f/d)",
-      "company": "Fresenius Kabi",
-      "first_seen": "2026-11-20T15:11:31.420496",
-      "score": 45.0
-    },
-    "86e7cf63c8dcb027a4d287a4acb04e76": {
-      "title": "Chief Operating Officer (m/w/d) - Clinical Research Organisation",
-      "company": "Constares GmbH",
-      "first_seen": "2026-11-20T15:11:31.420497",
-      "score": 40.0
-    },
-    "4aadad836824a95230fcf0aa421d59d3": {
-      "title": "Head of Operations (m/w/x)",
-      "company": "Instaffo",
-      "first_seen": "2026-11-20T15:11:31.420499",
-      "score": 55.0
-    },
-    "f13adb32fb4837f86f472684f48f6cb6": {
-      "title": "Head of Operations (m/w/d)",
-      "company": "gocomo",
-      "first_seen": "2026-11-20T15:11:31.420501",
-      "score": 55.0
-    },
-    "ab5a415c6a1e6e15fae6c2b16a38c231": {
-      "title": "Senior Manager/Associate Director - Commercial Excellence (1260)",
-      "company": "Axtria - Ingenious Insights",
-      "first_seen": "2026-11-20T15:11:31.420502",
-      "score": 60.0
-    },
-    "bea75dc5e2b100fc824df956f91c6732": {
-      "title": "AISI Operations Lead (m/f/d)- AI Strategy, Portfolio & Business Operations",
-      "company": "AstraZeneca",
-      "first_seen": "2026-11-20T15:11:31.420503",
-      "score": 55.0
-    },
-    "23351cdb8e766cf4dfb40ea9e3f269ff": {
-      "title": "Head of Product Management & Workflow Management REF (m/f/x)",
-      "company": "ZEISS Group",
-      "first_seen": "2026-11-21T14:30:04.628704",
-      "score": 60.0
-    },
-    "4fda4fa7a088656385136d56ffd3355f": {
-      "title": "Head of Product Group Chromatography Consumables (x|f|m)",
-      "company": "Sartorius",
-      "first_seen": "2026-11-21T14:30:04.628718",
-      "score": 55.0
-    },
-    "8aa559252cd3d234f36686355f312f02": {
-      "title": "Associate Director - Digital Engagement Germany Hub",
-      "company": "Eli Lilly and Company",
-      "first_seen": "2026-11-21T14:30:04.628720",
-      "score": 55.0
-    },
-    "1fe2e3c8c4850c2cfc0e280d5160955c": {
-      "title": "Associate Director, Marketing Oncology - Germany",
-      "company": "Genmab",
-      "first_seen": "2026-11-21T14:30:04.628722",
-      "score": 55.0
-    },
-    "61607267812139eacc86c384aa15751c": {
-      "title": "Head of Data Operations, Systems & Standards - Clinical Data, Patient Safety",
-      "company": "Sandoz in Deutschland",
-      "first_seen": "2026-11-21T14:30:04.628723",
-      "score": 45.0
-    },
-    "39ea088426e5b5afedd04e32159187aa": {
-      "title": "Country Cluster Lead - Endocrinology and Metabolic Health - Eastern Europe",
-      "company": "Syneos Health Commercial Solutions",
-      "first_seen": "2026-11-21T14:30:04.628725",
-      "score": 40.0
-    },
-    "a543a9579c96dddb18bf27515f553a6f": {
-      "title": "Country Cluster Lead - Endocrinology and Metabolic Health - Eastern Europe",
-      "company": "Syneos Health Commercial Solutions",
-      "first_seen": "2026-11-21T14:30:04.628727",
-      "score": 40.0
-    },
-    "5e1153aa4a6fab2232fa299f4c4bfed1": {
-      "title": "Head of Sales and Business Development \u2013 DACH & Nordics (f/m/d)",
-      "company": "CSEE DE",
-      "first_seen": "2026-11-21T14:30:04.628728",
-      "score": 40.0
-    },
-    "321c9bac1a2a8923b47c4d56adf186bd": {
-      "title": "Strategic Partnerships Lead (all genders)",
-      "company": "getolo",
-      "first_seen": "2026-11-21T14:30:04.628730",
-      "score": 40.0
-    },
     "f218cb2a1e47cd85d9bca99e633e2e76": {
       "title": "(Senior) Director / Vice President Life Sciences Germany (m/w/d)",
       "company": "Capgemini Invent",
@@ -1889,11 +1757,29 @@
       "company": "Notion",
       "first_seen": "2026-12-20T11:53:17.988048",
       "score": 55.0
+    },
+    "01a4515604bfa56a3dc031fd9256e60f": {
+      "title": "Head of Product Management (m/f/x)",
+      "company": "Data4Life",
+      "first_seen": "2026-12-21T14:44:51.012184",
+      "score": 60.0
+    },
+    "058456ed50d8e7ed7c9c5e8ffa7941fa": {
+      "title": "Strategic Partnerships Lead - Hybrid (all genders)",
+      "company": "getolo",
+      "first_seen": "2026-12-21T14:44:51.012195",
+      "score": 40.0
+    },
+    "45cd16cac6d25992b290bd7deb6d5513": {
+      "title": "Senior Manager, Data Engineering (DataOps) (m/f/d)",
+      "company": "Redcare Pharmacy",
+      "first_seen": "2026-12-21T14:44:51.012198",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-20T11:53:17.988053",
+  "last_run": "2026-12-21T14:44:51.012203",
   "stats": {
-    "total_seen": 315,
-    "total_reported": 2398
+    "total_seen": 296,
+    "total_reported": 2401
   }
 }
