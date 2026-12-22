@@ -1775,11 +1775,71 @@
       "company": "Redcare Pharmacy",
       "first_seen": "2026-12-21T14:44:51.012198",
       "score": 40.0
+    },
+    "32ff49b4ef4e484b248e61a9b3532f1f": {
+      "title": "Head of Commercial, Germany",
+      "company": "Eucalyptus",
+      "first_seen": "2026-12-22T13:46:49.792637",
+      "score": 60.0
+    },
+    "c800e7d820313ca55400f5e7ee62f693": {
+      "title": "Manager / Senior Manager Inhouse Consulting - Data & AI Strategy",
+      "company": "Merck Group",
+      "first_seen": "2026-12-22T13:46:49.792648",
+      "score": 40.0
+    },
+    "63f05a34d252b8e9f61cf07b36fef84f": {
+      "title": "Senior Director, Supplier Relationship Management 1",
+      "company": "Teva Pharmaceuticals",
+      "first_seen": "2026-12-22T13:46:49.792652",
+      "score": 45.0
+    },
+    "438d7d71152b050b055fdec23c317c4f": {
+      "title": "Lead Cloud Software Architect - Pharma Solutions (w/m/x)",
+      "company": "NTT DATA Europe & Latam",
+      "first_seen": "2026-12-22T13:46:49.792655",
+      "score": 40.0
+    },
+    "b107329034eee1543c3a3aa3def85f91": {
+      "title": "VP Partnerships & Managing Director",
+      "company": "Sievo",
+      "first_seen": "2026-12-22T13:46:49.792657",
+      "score": 40.0
+    },
+    "9dece25a0268f3d7c509d32e6399d1fb": {
+      "title": "VP Partnerships & Managing Director",
+      "company": "Sievo",
+      "first_seen": "2026-12-22T13:46:49.792660",
+      "score": 40.0
+    },
+    "63497d6f8151c0ccec88115b1b255019": {
+      "title": "Country Manager (m/f/d) \u2013 Alpine (Switzerland & Austria)",
+      "company": "Artivion EMEA",
+      "first_seen": "2026-12-22T13:46:49.792663",
+      "score": 55.0
+    },
+    "f723766d078373738b0a3494f95455b6": {
+      "title": "Senior Manager Business Development Healthcare (m/w/d)",
+      "company": "DP World",
+      "first_seen": "2026-12-22T13:46:49.792665",
+      "score": 45.0
+    },
+    "d757f44567e9214ae464743e03803c27": {
+      "title": "Head of AI Strategy (m/w/d)",
+      "company": "Dr. Wolff Group",
+      "first_seen": "2026-12-22T13:46:49.792668",
+      "score": 40.0
+    },
+    "62a5e4d83b75b5a0abc35245f5bbd7fb": {
+      "title": "Leiter Technologie und Innovation m/w/d",
+      "company": "Dr. Weick Executive Search GmbH",
+      "first_seen": "2026-12-22T13:46:49.792671",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-21T14:44:51.012203",
+  "last_run": "2026-12-22T13:46:49.792678",
   "stats": {
-    "total_seen": 296,
-    "total_reported": 2401
+    "total_seen": 306,
+    "total_reported": 2411
   }
 }
