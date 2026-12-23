@@ -1,74 +1,60 @@
-# 🎯 Daily Job Report — 2026-12-22
+# 🎯 Daily Job Report — 2026-12-23
 
-**10** new matches | **0** high relevance
+**8** new matches | **0** high relevance
 
 ---
 
-### 1. 🟡 Head of Commercial, Germany
-**Eucalyptus** · 📍 Berlin Metropolitan Area · Score: 60/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-commercial-germany-at-eucalyptus-4496226636)
-  - Title match: 'head of commercial'
-  - Keywords (1): commercial
-  - Location: 'berlin'
-
-### 2. 🟡 Country Manager (m/f/d) – Alpine (Switzerland & Austria)
-**Artivion EMEA** · 📍 Hechingen, Baden-Württemberg, Germany · Score: 55/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/country-manager-m-f-d-%E2%80%93-alpine-switzerland-austria-at-artivion-emea-4503195399)
-  - Title match: 'country manager'
+### 1. 🟡 Kaufmännische:r Leiter:in / General Manager (m/w/d) Deutschland
+**Lovebetter Gesellschaft für männliche Sexualität** · 📍 Berlin, Berlin, Germany · Score: 55/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/kaufm%C3%A4nnische-r-leiter-in-general-manager-m-w-d-deutschland-at-lovebetter-gesellschaft-f%C3%BCr-m%C3%A4nnliche-sexualit%C3%A4t-4505915674)
+  - Title match: 'general manager'
   - Location: 'germany'
 
-### 3. ⚪ Senior Director, Supplier Relationship Management 1
-**Teva Pharmaceuticals** · 📍 Ulm, Baden-Württemberg, Germany · Score: 45/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/senior-director-supplier-relationship-management-1-at-teva-pharmaceuticals-4480362930)
-  - Seniority match: 'director'
-  - Keywords (2): pharma, pharmaceutical
-  - Location: 'germany'
-
-### 4. ⚪ Senior Manager Business Development Healthcare (m/w/d)
-**DP World** · 📍 Germany · Score: 45/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/senior-manager-business-development-healthcare-m-w-d-at-dp-world-4488866016)
-  - Seniority match: 'senior manager'
-  - Keywords (2): healthcare, business development
-  - Location: 'germany'
-
-### 5. ⚪ Manager / Senior Manager Inhouse Consulting - Data & AI Strategy
-**Merck Group** · 📍 Darmstadt, Hesse, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/manager-senior-manager-inhouse-consulting-data-ai-strategy-at-merck-group-4444967110)
-  - Seniority match: 'senior manager'
-  - Keywords (1): strategy
-  - Location: 'germany'
-
-### 6. ⚪ Lead Cloud Software Architect - Pharma Solutions (w/m/x)
-**NTT DATA Europe & Latam** · 📍 Ettlingen, Baden-Württemberg, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/lead-cloud-software-architect-pharma-solutions-w-m-x-at-ntt-data-europe-latam-4487125443)
+### 2. 🟡 Dental Professional Lead (all genders)
+**Philips** · 📍 Germany · Score: 50/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/dental-professional-lead-all-genders-at-philips-4496607356)
   - Seniority match: 'lead'
+  - Location: 'germany'
+  - Target company: Philips Health Innovation
+
+### 3. 🟡 Director of Frontier Sciences EU | Head of Frontier Sciences Europe
+**Boehringer Ingelheim** · 📍 Biberach an der Riß, Baden-Württemberg, Germany · Score: 50/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-of-frontier-sciences-eu-head-of-frontier-sciences-europe-at-boehringer-ingelheim-4505425964)
+  - Seniority match: 'head of'
+  - Location: 'germany'
+  - Target company: Boehringer Ingelheim Digital Lab
+
+### 4. ⚪ Commercial Director (m/w/d) – Digital Health / DiGA
+**Vivira Health Lab** · 📍 Berlin, Berlin, Germany · Score: 45/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/commercial-director-m-w-d-%E2%80%93-digital-health-diga-at-vivira-health-lab-4504665875)
+  - Seniority match: 'director'
+  - Keywords (2): digital health, commercial
+  - Location: 'germany'
+
+### 5. ⚪ Director Product Management (gn) - Technology Platforms
+**ageneo Life Science Experts (Interim Solutions) GmbH** · 📍 Bavaria, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-product-management-gn-technology-platforms-at-ageneo-life-science-experts-interim-solutions-gmbh-4503531630)
+  - Seniority match: 'director'
+  - Keywords (1): product management
+  - Location: 'germany'
+
+### 6. ⚪ DACH Commercial Lead (m/f/d)
+**Uniphar Group** · 📍 Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/dach-commercial-lead-m-f-d-at-uniphar-group-4504466695)
+  - Seniority match: 'lead'
+  - Keywords (1): commercial
+  - Location: 'germany'
+
+### 7. ⚪ Geschäftsleiter Vertrieb (m/w/d)
+**kohlpharma GmbH** · 📍 Merzig, Saarland, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/gesch%C3%A4ftsleiter-vertrieb-m-w-d-at-kohlpharma-gmbh-4505946347)
+  - Seniority match: 'leiter'
   - Keywords (1): pharma
   - Location: 'germany'
 
-### 7. ⚪ VP Partnerships & Managing Director
-**Sievo** · 📍 Munich, Bavaria, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/vp-partnerships-managing-director-at-sievo-4505166833)
-  - Seniority match: 'director'
-  - Keywords (1): partnerships
-  - Location: 'germany'
-
-### 8. ⚪ VP Partnerships & Managing Director
-**Sievo** · 📍 Frankfurt am Main, Hesse, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/vp-partnerships-managing-director-at-sievo-4505176356)
-  - Seniority match: 'director'
-  - Keywords (1): partnerships
-  - Location: 'germany'
-
-### 9. ⚪ Head of AI Strategy (m/w/d)
-**Dr. Wolff Group** · 📍 Bielefeld, North Rhine-Westphalia, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-ai-strategy-m-w-d-at-dr-wolff-group-4480527266)
+### 8. ⚪ Head of Antibody Discovery and Protein Engineering (all genders)
+**Merck Healthcare** · 📍 Darmstadt, Hesse, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-antibody-discovery-and-protein-engineering-all-genders-at-merck-healthcare-4505423162)
   - Seniority match: 'head of'
-  - Keywords (1): strategy
-  - Location: 'germany'
-
-### 10. ⚪ Leiter Technologie und Innovation m/w/d
-**Dr. Weick Executive Search GmbH** · 📍 Titisee-Neustadt, Baden-Württemberg, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/leiter-technologie-und-innovation-m-w-d-at-dr-weick-executive-search-gmbh-4505175221)
-  - Seniority match: 'leiter'
-  - Keywords (1): innovation
+  - Keywords (1): healthcare
   - Location: 'germany'
