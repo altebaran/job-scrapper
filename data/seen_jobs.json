@@ -1,143 +1,5 @@
 {
   "seen": {
-    "59bd328398964d3b5e05d7e7f5df6be3": {
-      "title": "Head of Digital Growth & E-Commerce \u2013 D2C / Health & Wellness (w/m/d)",
-      "company": "Right Search",
-      "first_seen": "2026-11-25T17:02:13.245085",
-      "score": 40.0
-    },
-    "305a21093b000bf2aeb16549372e218f": {
-      "title": "Chief of Staff (m/f/d)",
-      "company": "DeepSpin",
-      "first_seen": "2026-11-25T17:02:13.245107",
-      "score": 55.0
-    },
-    "cc1838dd2980e15319a61bbb5ddbbecf": {
-      "title": "Global Director Business Development Test and Measurement (m/f/d)",
-      "company": "Rohde & Schwarz",
-      "first_seen": "2026-11-25T17:02:13.245110",
-      "score": 40.0
-    },
-    "93995f7267bd9528e0b306c8184bfc5b": {
-      "title": "Head of Operations",
-      "company": "Fahrengold",
-      "first_seen": "2026-11-25T17:02:13.245112",
-      "score": 55.0
-    },
-    "71427a877b26331601b75bf6289339d2": {
-      "title": "Director of Operations / Leiter Operations - COO (m/w/d)",
-      "company": "FRERK Aggregatebau GmbH",
-      "first_seen": "2026-11-25T17:02:13.245114",
-      "score": 55.0
-    },
-    "1a1773cf6a20a04caea8cfbab8b53402": {
-      "title": "Technischer Leiter/ Head of Operations (m/w/d)",
-      "company": "Otto Kuennecke GmbH",
-      "first_seen": "2026-11-25T17:02:13.245116",
-      "score": 55.0
-    },
-    "dab5ad698dbd8ed7991cdd3f9c38f218": {
-      "title": "Associate Director (m/f/x), Brand Marketing - Immunology",
-      "company": "CSL",
-      "first_seen": "2026-11-25T17:02:13.245118",
-      "score": 55.0
-    },
-    "0f97cee8fb21f67017b6662dc8dfb4e5": {
-      "title": "EMEA Marketing Director (m/f/d)",
-      "company": "Abbott",
-      "first_seen": "2026-11-25T17:02:13.245120",
-      "score": 50.0
-    },
-    "90d40fa5eebf449d815dba296047b589": {
-      "title": "Chief Commercial Officer m/w/d",
-      "company": "Busold Consulting GmbH",
-      "first_seen": "2026-11-25T17:02:13.245121",
-      "score": 40.0
-    },
-    "8fc23e1da22ddacb90f9f29c7cbbc2c7": {
-      "title": "Head of Discovery Safety - all genders",
-      "company": "Sanofi",
-      "first_seen": "2026-11-25T17:02:13.245123",
-      "score": 50.0
-    },
-    "cb2aef6136da4fd455fda5566ba76c74": {
-      "title": "Global Technical Innovation Lead (d/f/m)",
-      "company": "Essity",
-      "first_seen": "2026-11-25T17:02:13.245124",
-      "score": 40.0
-    },
-    "c647c7c38069cba8adceebb30cfca735": {
-      "title": "Global Technical Innovation Lead (d/f/m)",
-      "company": "Essity",
-      "first_seen": "2026-11-25T17:02:13.245125",
-      "score": 40.0
-    },
-    "08ca85ce7d0dfd21c66936528dec09fc": {
-      "title": "Know your rights",
-      "company": "Philips Health Innovation",
-      "first_seen": "2026-11-25T17:02:13.245126",
-      "score": 40.0
-    },
-    "d1324879c00c6d9af5bd00726e1bf1e5": {
-      "title": "English",
-      "company": "AstraZeneca Innovation",
-      "first_seen": "2026-11-25T17:02:13.245127",
-      "score": 40.0
-    },
-    "f6175c67e0ca69b6f015c17fc95f0589": {
-      "title": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439",
-      "company": "AstraZeneca Innovation",
-      "first_seen": "2026-11-25T17:02:13.245129",
-      "score": 40.0
-    },
-    "07d0fdac0142af92a5609f0f5a66d304": {
-      "title": "Deutsch",
-      "company": "AstraZeneca Innovation",
-      "first_seen": "2026-11-25T17:02:13.245130",
-      "score": 40.0
-    },
-    "ec34abf4980d85cd72c30e2950dffe9b": {
-      "title": "Fran\u00e7ais",
-      "company": "AstraZeneca Innovation",
-      "first_seen": "2026-11-25T17:02:13.245131",
-      "score": 40.0
-    },
-    "011feb81124c0231e5c8e3c7f24dd87a": {
-      "title": "Alexion",
-      "company": "AstraZeneca Innovation",
-      "first_seen": "2026-11-25T17:02:13.245132",
-      "score": 40.0
-    },
-    "86824b945dccf2bf50f430bd85653e93": {
-      "title": "Fusion Pharma",
-      "company": "AstraZeneca Innovation",
-      "first_seen": "2026-11-25T17:02:13.245133",
-      "score": 45.0
-    },
-    "f01a42663821ac7374acd4ff2e91866e": {
-      "title": "Join Talent Network",
-      "company": "AstraZeneca Innovation",
-      "first_seen": "2026-11-25T17:02:13.245134",
-      "score": 40.0
-    },
-    "31c264c20683e0825dcf1cbf8791de5e": {
-      "title": "GET MATCHED TO A JOBUPLOAD YOUR RESUME",
-      "company": "AstraZeneca Innovation",
-      "first_seen": "2026-11-25T17:02:13.245135",
-      "score": 40.0
-    },
-    "f5580b78712ba466f1b9cdb32173f452": {
-      "title": "AlexionWe expanded our scientific footprint with the acquisition of Alexion's cutting-edge work in rare disease therapeutics.",
-      "company": "AstraZeneca Innovation",
-      "first_seen": "2026-11-25T17:02:13.245136",
-      "score": 45.0
-    },
-    "50bc525ab4cec884a4756a40c1cef9db": {
-      "title": "Job Application Privacy Notice",
-      "company": "AstraZeneca Innovation",
-      "first_seen": "2026-11-25T17:02:13.245137",
-      "score": 40.0
-    },
     "0116df5e8d83e5c365263a3769f1ff50": {
       "title": "Head of Product Commercial Unit (m/w/d)",
       "company": "CompuGroup Medical SE & Co. KGaA",
@@ -1847,11 +1709,161 @@
       "company": "HARMAN International",
       "first_seen": "2026-12-25T13:26:08.080771",
       "score": 45.0
+    },
+    "4d38a7ca42a62ac080d0e6bfb57332ab": {
+      "title": "Head of Digital Growth & E-Commerce \u2013 D2C / Health & Wellness (w/m/d)",
+      "company": "Right Search",
+      "first_seen": "2026-12-26T12:44:46.188919",
+      "score": 40.0
+    },
+    "695a594bd4110a0df1eb4c2ab04a1a58": {
+      "title": "Senior Director - Product Management - EU Veeva Nitro",
+      "company": "Veeva Systems",
+      "first_seen": "2026-12-26T12:44:46.188929",
+      "score": 40.0
+    },
+    "6e0f54920af371fb3218d85ecb07c0ba": {
+      "title": "Projektleiter Healthcare - Business Consulting (w/m/d)",
+      "company": "EY",
+      "first_seen": "2026-12-26T12:44:46.188931",
+      "score": 40.0
+    },
+    "a1817b43967f4d6a247cfcde235b9fce": {
+      "title": "(Associate) Vice President (f/m/d) - Siemens Advanta",
+      "company": "Siemens",
+      "first_seen": "2026-12-26T12:44:46.188933",
+      "score": 50.0
+    },
+    "4a217d75a7371ed6f4f9485c8f750978": {
+      "title": "Principal S/4HANA Transformation Consultant f\u00fcr Healthcare (m/w/d)",
+      "company": "Atos",
+      "first_seen": "2026-12-26T12:44:46.188934",
+      "score": 40.0
+    },
+    "8834c4ef634dab0a539fa72e8d6e8927": {
+      "title": "VP Operations",
+      "company": "ICEYE",
+      "first_seen": "2026-12-26T12:44:46.188935",
+      "score": 55.0
+    },
+    "e91ba91c39deaf5a50f0af7035531eb9": {
+      "title": "General Manager Hessen (m/f/d)",
+      "company": "Buena",
+      "first_seen": "2026-12-26T12:44:46.188936",
+      "score": 55.0
+    },
+    "ae67e134ef36998d934bda9a638b5ed8": {
+      "title": "HEAD OF PRODUCTION &  ENGINEERING",
+      "company": "Elvis Eis",
+      "first_seen": "2026-12-26T12:44:46.188941",
+      "score": 55.0
+    },
+    "18a66ab5e19da0d54329f6491f485cdf": {
+      "title": "Country Cluster Lead - Endocrinology and Metabolic Health - Eastern Europe",
+      "company": "Syneos Health Commercial Solutions",
+      "first_seen": "2026-12-26T12:44:46.188943",
+      "score": 40.0
+    },
+    "e063b10d7d88350f252ecea3f63e0f44": {
+      "title": "Director Business Development - Oncology",
+      "company": "TFS HealthScience",
+      "first_seen": "2026-12-26T12:44:46.188945",
+      "score": 40.0
+    },
+    "929408a22a83ccebdde7b1b4d42faa41": {
+      "title": "Country Manager - German Speaker",
+      "company": "Emma \u2013 The Sleep Company",
+      "first_seen": "2026-12-26T12:44:46.188947",
+      "score": 55.0
+    },
+    "010b13419d517fe89931fd6f0469b2c2": {
+      "title": "Commercial Director PMCC",
+      "company": "Eaton",
+      "first_seen": "2026-12-26T12:44:46.188949",
+      "score": 40.0
+    },
+    "ed196c17633362dc4b7c78e4274ac81f": {
+      "title": "Business Development Director (m/w/d) - excel as entrepreneur through strategy, sales, and AI",
+      "company": "Vicoland",
+      "first_seen": "2026-12-26T12:44:46.188951",
+      "score": 45.0
+    },
+    "355730a32bf245b686911952fd87628c": {
+      "title": "Senior Manager Business Development Defense (w/m/d)",
+      "company": "LANXESS",
+      "first_seen": "2026-12-26T12:44:46.188953",
+      "score": 40.0
+    },
+    "08ca85ce7d0dfd21c66936528dec09fc": {
+      "title": "Know your rights",
+      "company": "Philips Health Innovation",
+      "first_seen": "2026-12-26T12:44:46.188955",
+      "score": 40.0
+    },
+    "d1324879c00c6d9af5bd00726e1bf1e5": {
+      "title": "English",
+      "company": "AstraZeneca Innovation",
+      "first_seen": "2026-12-26T12:44:46.188957",
+      "score": 40.0
+    },
+    "f6175c67e0ca69b6f015c17fc95f0589": {
+      "title": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439",
+      "company": "AstraZeneca Innovation",
+      "first_seen": "2026-12-26T12:44:46.188958",
+      "score": 40.0
+    },
+    "07d0fdac0142af92a5609f0f5a66d304": {
+      "title": "Deutsch",
+      "company": "AstraZeneca Innovation",
+      "first_seen": "2026-12-26T12:44:46.188960",
+      "score": 40.0
+    },
+    "ec34abf4980d85cd72c30e2950dffe9b": {
+      "title": "Fran\u00e7ais",
+      "company": "AstraZeneca Innovation",
+      "first_seen": "2026-12-26T12:44:46.188962",
+      "score": 40.0
+    },
+    "011feb81124c0231e5c8e3c7f24dd87a": {
+      "title": "Alexion",
+      "company": "AstraZeneca Innovation",
+      "first_seen": "2026-12-26T12:44:46.188963",
+      "score": 40.0
+    },
+    "86824b945dccf2bf50f430bd85653e93": {
+      "title": "Fusion Pharma",
+      "company": "AstraZeneca Innovation",
+      "first_seen": "2026-12-26T12:44:46.188965",
+      "score": 45.0
+    },
+    "f01a42663821ac7374acd4ff2e91866e": {
+      "title": "Join Talent Network",
+      "company": "AstraZeneca Innovation",
+      "first_seen": "2026-12-26T12:44:46.188966",
+      "score": 40.0
+    },
+    "31c264c20683e0825dcf1cbf8791de5e": {
+      "title": "GET MATCHED TO A JOBUPLOAD YOUR RESUME",
+      "company": "AstraZeneca Innovation",
+      "first_seen": "2026-12-26T12:44:46.188968",
+      "score": 40.0
+    },
+    "f5580b78712ba466f1b9cdb32173f452": {
+      "title": "AlexionWe expanded our scientific footprint with the acquisition of Alexion's cutting-edge work in rare disease therapeutics.",
+      "company": "AstraZeneca Innovation",
+      "first_seen": "2026-12-26T12:44:46.188970",
+      "score": 45.0
+    },
+    "50bc525ab4cec884a4756a40c1cef9db": {
+      "title": "Job Application Privacy Notice",
+      "company": "AstraZeneca Innovation",
+      "first_seen": "2026-12-26T12:44:46.188971",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-25T13:26:08.080775",
+  "last_run": "2026-12-26T12:44:46.188977",
   "stats": {
-    "total_seen": 308,
-    "total_reported": 2438
+    "total_seen": 310,
+    "total_reported": 2463
   }
 }
