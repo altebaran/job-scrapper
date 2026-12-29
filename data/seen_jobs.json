@@ -1811,11 +1811,35 @@
       "company": "Vara (formerly Merantix Healthcare)",
       "first_seen": "2026-12-28T16:00:51.117552",
       "score": 40.0
+    },
+    "7451f3cd746c48df4b1407aacbf99d69": {
+      "title": "Head of Sales \u2013 HealthTech & Pharma (w/m/d)",
+      "company": "Medudy",
+      "first_seen": "2026-12-29T14:48:46.129861",
+      "score": 45.0
+    },
+    "9c7b45c3e92fd0fbb49bf5c95e854843": {
+      "title": "Senior Director Business Development",
+      "company": "PSI CRO",
+      "first_seen": "2026-12-29T14:48:46.129878",
+      "score": 40.0
+    },
+    "f3e0ab3d6dedb30d6ed4cf36edbc0e69": {
+      "title": "Director Business Development OT",
+      "company": "TeamViewer",
+      "first_seen": "2026-12-29T14:48:46.129882",
+      "score": 40.0
+    },
+    "de7f2c08db18d2866abb2f0f8758fc5f": {
+      "title": "Chief Scientific Officer",
+      "company": "Cercaphus Therapeutics",
+      "first_seen": "2026-12-29T14:48:46.129885",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-28T16:00:51.117560",
+  "last_run": "2026-12-29T14:48:46.129893",
   "stats": {
-    "total_seen": 302,
-    "total_reported": 2488
+    "total_seen": 306,
+    "total_reported": 2492
   }
 }
