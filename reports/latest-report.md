@@ -1,33 +1,40 @@
-# 🎯 Daily Job Report — 2026-12-29
+# 🎯 Daily Job Report — 2026-12-30
 
-**4** new matches | **0** high relevance
+**5** new matches | **0** high relevance
 
 ---
 
-### 1. ⚪ Head of Sales – HealthTech & Pharma (w/m/d)
-**Medudy** · 📍 Berlin, Berlin, Germany · Score: 45/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-sales-%E2%80%93-healthtech-pharma-w-m-d-at-medudy-4505063623)
+### 1. 🟡 Director of Business Development
+**Adalvo** · 📍 Munich, Bavaria, Germany · Score: 60/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-of-business-development-at-adalvo-4507369195)
+  - Title match: 'director of business development'
+  - Keywords (1): business development
+  - Location: 'germany'
+
+### 2. 🟡 Head of Livestock Deutschland
+**Boehringer Ingelheim** · 📍 Ingelheim am Rhein, Rhineland-Palatinate, Germany · Score: 50/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-livestock-deutschland-at-boehringer-ingelheim-4507078342)
   - Seniority match: 'head of'
-  - Keywords (2): healthtech, pharma
   - Location: 'germany'
+  - Target company: Boehringer Ingelheim Digital Lab
 
-### 2. ⚪ Senior Director Business Development
-**PSI CRO** · 📍 Munich, Bavaria, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/senior-director-business-development-at-psi-cro-4505085884)
+### 3. ⚪ Director of Partnerships
+**GetYourGuide** · 📍 Berlin, Berlin, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-of-partnerships-at-getyourguide-4500017660)
   - Seniority match: 'director'
-  - Keywords (1): business development
+  - Keywords (1): partnerships
   - Location: 'germany'
 
-### 3. ⚪ Director Business Development OT
-**TeamViewer** · 📍 Munich, Bavaria, Germany · Score: 40/100
-🔗 [LinkedIn](https://de.linkedin.com/jobs/view/director-business-development-ot-at-teamviewer-4507022913)
-  - Seniority match: 'director'
-  - Keywords (1): business development
+### 4. ⚪ Head of Data Strategy, Analytics & Engineering (m/w/d)
+**Dr. Ausbüttel GmbH & Co. KG** · 📍 Dortmund, North Rhine-Westphalia, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/head-of-data-strategy-analytics-engineering-m-w-d-at-dr-ausb%C3%BCttel-gmbh-co-kg-4445534017)
+  - Seniority match: 'head of'
+  - Keywords (1): strategy
   - Location: 'germany'
 
-### 4. ⚪ Chief Scientific Officer
-**Cercaphus Therapeutics** · 📍 Munich, Bavaria, Germany · Score: 40/100
-🔗 [LinkedIn]()
-  - Seniority match: 'chief'
-  - Keywords (1): therapeutic
+### 5. ⚪ Team Lead Product Management (f/m/x)
+**Patronus Group** · 📍 Berlin, Berlin, Germany · Score: 40/100
+🔗 [LinkedIn](https://de.linkedin.com/jobs/view/team-lead-product-management-f-m-x-at-patronus-group-4490907337)
+  - Seniority match: 'lead'
+  - Keywords (1): product management
   - Location: 'germany'

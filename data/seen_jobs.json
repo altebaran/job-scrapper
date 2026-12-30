@@ -1,65 +1,5 @@
 {
   "seen": {
-    "84eb1db82eb4ee6bd920553a85a57144": {
-      "title": "Projektleiter Healthcare - Business Consulting (w/m/d)",
-      "company": "EY",
-      "first_seen": "2026-11-29T15:21:50.751728",
-      "score": 40.0
-    },
-    "d5fa06e258f3b37681f932fdc5109274": {
-      "title": "Digital Biomarker Science & Technology Neuroscience Lead",
-      "company": "Roche",
-      "first_seen": "2026-11-29T15:21:50.751739",
-      "score": 50.0
-    },
-    "2cdd15bd48471c28f1cda9d30bdc8677": {
-      "title": "Head of IT & Digital Transformation (m/f/d) \u2013 IT strategy, ERP & AI",
-      "company": "PRCSS GmbH (as recruitment consultancy)",
-      "first_seen": "2026-11-29T15:21:50.751742",
-      "score": 45.0
-    },
-    "0e13aaf032a7bc24c9444a074bb90410": {
-      "title": "German Speaking Head of Digital Growth & E-Commerce (Hybrid)",
-      "company": "Ignite",
-      "first_seen": "2026-11-29T15:21:50.751744",
-      "score": 40.0
-    },
-    "cb45b04d63b125ef0b242b5e3605fe32": {
-      "title": "Regional Access Manager - Insights and Strategy Management (all genders) (Vollzeit, unbefristet)",
-      "company": "AbbVie",
-      "first_seen": "2026-11-29T15:21:50.751745",
-      "score": 40.0
-    },
-    "ee8497a296b7e07e1f2e6b0222a6aa94": {
-      "title": "Senior Director, Market Access",
-      "company": "Alexion Pharmaceuticals, Inc.",
-      "first_seen": "2026-11-29T15:21:50.751747",
-      "score": 50.0
-    },
-    "452dcc84a8ca24817c05d1b7f0d8837e": {
-      "title": "Associate Director, Commercial Operations, Germany",
-      "company": "Acadia Pharmaceuticals",
-      "first_seen": "2026-11-29T15:21:50.751748",
-      "score": 70.0
-    },
-    "956b6d548883ef9731c5c3fd4be425c1": {
-      "title": "Head of Commercial Excellence & Country Performance (m/w/d)",
-      "company": "Carrier",
-      "first_seen": "2026-11-29T15:21:50.751750",
-      "score": 60.0
-    },
-    "93e9a2b4261dd382dfc0a788f6b4bbe3": {
-      "title": "Lead Solution Architect & Go-to-Market Manager (w/m/x) - Application Management Services",
-      "company": "NTT DATA Europe & Latam",
-      "first_seen": "2026-11-29T15:21:50.751751",
-      "score": 40.0
-    },
-    "21cde9869373440a426c2eb8d171665a": {
-      "title": "Lead Solution Architect & Go-to-Market Manager (w/m/x) - Application Management Services",
-      "company": "NTT DATA Europe & Latam",
-      "first_seen": "2026-11-29T15:21:50.751752",
-      "score": 40.0
-    },
     "1fa0acb5f0776a30416670b54f96b609": {
       "title": "Digital Health Director \u2013 Western Europe",
       "company": "Medtronic",
@@ -1835,11 +1775,41 @@
       "company": "Cercaphus Therapeutics",
       "first_seen": "2026-12-29T14:48:46.129885",
       "score": 40.0
+    },
+    "c0ed23dbf0d202271c7e15abf067a611": {
+      "title": "Director of Business Development",
+      "company": "Adalvo",
+      "first_seen": "2026-12-30T13:57:10.652678",
+      "score": 60.0
+    },
+    "d411ca7031ad464d78effa1602561537": {
+      "title": "Director of Partnerships",
+      "company": "GetYourGuide",
+      "first_seen": "2026-12-30T13:57:10.652702",
+      "score": 40.0
+    },
+    "14e8a76130cb2aa35e2793e9af6e2adb": {
+      "title": "Head of Data Strategy, Analytics & Engineering (m/w/d)",
+      "company": "Dr. Ausb\u00fcttel GmbH & Co. KG",
+      "first_seen": "2026-12-30T13:57:10.652704",
+      "score": 40.0
+    },
+    "9793a4006a708bc335169d1bdd8349b5": {
+      "title": "Team Lead Product Management (f/m/x)",
+      "company": "Patronus Group",
+      "first_seen": "2026-12-30T13:57:10.652705",
+      "score": 40.0
+    },
+    "4d42ec3e00f35998b739d82be5b8f851": {
+      "title": "Head of Livestock Deutschland",
+      "company": "Boehringer Ingelheim",
+      "first_seen": "2026-12-30T13:57:10.652707",
+      "score": 50.0
     }
   },
-  "last_run": "2026-12-29T14:48:46.129893",
+  "last_run": "2026-12-30T13:57:10.652711",
   "stats": {
-    "total_seen": 306,
-    "total_reported": 2492
+    "total_seen": 301,
+    "total_reported": 2497
   }
 }
