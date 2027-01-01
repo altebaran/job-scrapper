@@ -1,107 +1,5 @@
 {
   "seen": {
-    "9a59943d4e3530c903f0081531196d69": {
-      "title": "Strategy & Operations Director (m/w/d)",
-      "company": "Johnson & Johnson",
-      "first_seen": "2026-12-02T01:49:35.009126",
-      "score": 55.0
-    },
-    "133a9c9de57a80e2c8da45c471716c6f": {
-      "title": "Head of Biopharma Germany & Switzerland (m/f/d)",
-      "company": "Fresenius Kabi",
-      "first_seen": "2026-12-02T01:49:35.009140",
-      "score": 40.0
-    },
-    "9805760d9e2bf91dddf0244d51d4e0bd": {
-      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
-      "company": "OPTIMA pharma",
-      "first_seen": "2026-12-02T01:49:35.009143",
-      "score": 40.0
-    },
-    "a661d437812861cb38bb4646d5059025": {
-      "title": "Head of Operations/Country Lead: Germany",
-      "company": "Pod Talent",
-      "first_seen": "2026-12-02T01:49:35.009145",
-      "score": 55.0
-    },
-    "1a0da7a5c2097d06e51d0a15a4cc836f": {
-      "title": "Associate Director Brand Marketing & Media (m/f/d)",
-      "company": "Redcare Pharmacy",
-      "first_seen": "2026-12-02T01:49:35.009146",
-      "score": 60.0
-    },
-    "68f163139cdfa3eab8a93235e2bcfacf": {
-      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
-      "company": "OPTIMA pharma",
-      "first_seen": "2026-12-02T01:49:35.009148",
-      "score": 40.0
-    },
-    "8be985e3e2da226e2282feefe219b2d6": {
-      "title": "Gruppenleiter Entwicklung Digitalisierung (m/w/d)",
-      "company": "OPTIMA pharma",
-      "first_seen": "2026-12-02T01:49:35.009149",
-      "score": 40.0
-    },
-    "50e65116a309423bde156a456581702a": {
-      "title": "Client Outcomes Director (Healthcare & Life Sciences)",
-      "company": "SoftServe",
-      "first_seen": "2026-12-02T01:49:35.009161",
-      "score": 45.0
-    },
-    "a4a1a947beb63bca6ac3789862a2b076": {
-      "title": "Commercial Leader \u2013 Acute Care Germany (Monitoring Systems & Anesthesia) (m/w/d)",
-      "company": "GE HealthCare",
-      "first_seen": "2026-12-02T01:49:35.009162",
-      "score": 45.0
-    },
-    "563322d10512d8f3cd0969702990a449": {
-      "title": "Dental Professional Lead",
-      "company": "Philips",
-      "first_seen": "2026-12-02T01:49:35.009164",
-      "score": 50.0
-    },
-    "038456d78f7231e0209657a902e5a99b": {
-      "title": "Senior Director, Commercial, EU Center",
-      "company": "BridgeBio",
-      "first_seen": "2026-12-02T01:49:35.009165",
-      "score": 40.0
-    },
-    "f3abb1f70d218ed14fe3127e1e1e4551": {
-      "title": "Head of Business Development (all genders) \u2013 Medizintechnik / Life Sciences, High Tech & Electronics oder Consumer Products",
-      "company": "MHP \u2013 A Porsche Company",
-      "first_seen": "2026-12-02T01:49:35.009167",
-      "score": 65.0
-    },
-    "bde7ed1f41299f6ff19f998efcfd7847": {
-      "title": "Head of Business Development (all genders) \u2013 Medizintechnik / Life Sciences, High Tech & Electronics oder Consumer Products",
-      "company": "MHP \u2013 A Porsche Company",
-      "first_seen": "2026-12-02T01:49:35.009168",
-      "score": 65.0
-    },
-    "65121cfc1bbd27f92a9ef21c37889a46": {
-      "title": "Country Manager - Germany",
-      "company": "Glenmark Europe",
-      "first_seen": "2026-12-02T01:49:35.009170",
-      "score": 55.0
-    },
-    "33a82c859223316a5970c559231d46fe": {
-      "title": "Director Business Development - Biopharma (m/f/d)",
-      "company": "Fresenius Kabi",
-      "first_seen": "2026-12-02T01:49:35.009171",
-      "score": 45.0
-    },
-    "93f20fc7244e1af3ca5e1f5f0b60ad38": {
-      "title": "Head of Business Development (all genders) \u2013 Medizintechnik / Life Sciences, High Tech & Electronics oder Consumer Products",
-      "company": "MHP \u2013 A Porsche Company",
-      "first_seen": "2026-12-02T01:49:35.009173",
-      "score": 65.0
-    },
-    "02fa0b7f881beceba07aca07e6ae150f": {
-      "title": "BerlinSenior Manager Corporate Development (m/w/d)",
-      "company": "Fresenius Digital Health",
-      "first_seen": "2026-12-02T01:49:35.009174",
-      "score": 40.0
-    },
     "77c78a8ac143e7e8064b78abaf365135": {
       "title": "Head of Product & Design (w/m/d) - Berlin based",
       "company": "HUMANOO",
@@ -1817,11 +1715,35 @@
       "company": "Criteo",
       "first_seen": "2026-12-31T14:10:45.292079",
       "score": 40.0
+    },
+    "f796bacb2a9dde7e5447c345f265c19d": {
+      "title": "Director, Supplier Relationship Manager",
+      "company": "Teva Pharmaceuticals",
+      "first_seen": "2027-01-01T14:47:03.910033",
+      "score": 45.0
+    },
+    "9f644a18608f70ee391b5a3a4b99efeb": {
+      "title": "Associate Director C&IS Architecture",
+      "company": "BioNTech SE",
+      "first_seen": "2027-01-01T14:47:03.910045",
+      "score": 55.0
+    },
+    "fd3a9bf64eb4b1625bf26ab5f51e48d5": {
+      "title": "Regional Consultant Manager (m/w/d) - Electrophysiology - Region Bayern",
+      "company": "Johnson & Johnson MedTech",
+      "first_seen": "2027-01-01T14:47:03.910047",
+      "score": 40.0
+    },
+    "e70aa3c51350a9685c1e3286961dcf81": {
+      "title": "Regional Consultant Manager (m/w/d) - Electrophysiology - Region Bayern",
+      "company": "Johnson & Johnson MedTech",
+      "first_seen": "2027-01-01T14:47:03.910049",
+      "score": 40.0
     }
   },
-  "last_run": "2026-12-31T14:10:45.292087",
+  "last_run": "2027-01-01T14:47:03.910054",
   "stats": {
-    "total_seen": 303,
-    "total_reported": 2505
+    "total_seen": 290,
+    "total_reported": 2509
   }
 }
